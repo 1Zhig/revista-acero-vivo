@@ -1,1128 +1,2320 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ✏️ Título que aparece en la pestaña del navegador -->
-  <title>Acero Vivo · Revista digital de liderazgo</title>
-  <meta name="description" content="Fuerza que une, temple que resiste. Revista digital del equipo Titanes de Acero.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ✏️ Título que aparece en la pestaña del navegador -->
+    <title>Acero Vivo · Revista digital de liderazgo</title>
+    <meta
+      name="description"
+      content="Fuerza que une, temple que resiste. Revista digital del equipo Titanes de Acero."
+    />
 
-  <!-- Tipografías (Google Fonts) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Tipografías (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/main.js" defer></script>
-</head>
-<body>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <!-- Barra de progreso de lectura -->
+    <div class="progress" aria-hidden="true">
+      <span class="progress__bar"></span>
+    </div>
 
-  <!-- Barra de progreso de lectura -->
-  <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+    <a class="skip-link" href="#indice">Saltar al contenido</a>
 
-  <a class="skip-link" href="#indice">Saltar al contenido</a>
+    <!-- ===================== NAVEGACIÓN FIJA ===================== -->
+    <header class="site-header">
+      <nav class="nav" aria-label="Secciones de la revista">
+        <!-- ✏️ Nombre corto de la revista en la barra -->
+        <a class="nav__brand" href="#portada">Acero Vivo</a>
 
-  <!-- ===================== NAVEGACIÓN FIJA ===================== -->
-  <header class="site-header">
-    <nav class="nav" aria-label="Secciones de la revista">
-      <!-- ✏️ Nombre corto de la revista en la barra -->
-      <a class="nav__brand" href="#portada">Acero Vivo</a>
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Abrir menú"
+        >
+          <span></span><span></span><span></span>
+        </button>
 
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
-        <span></span><span></span><span></span>
-      </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li>
+            <a href="#portada"><b>01</b> Portada</a>
+          </li>
+          <li>
+            <a href="#indice"><b>02</b> Índice</a>
+          </li>
+          <li>
+            <a href="#autores"><b>03</b> Autores</a>
+          </li>
+          <li>
+            <a href="#adn"><b>04</b> ADN</a>
+          </li>
+          <li>
+            <a href="#articulo"><b>05</b> Artículo</a>
+          </li>
+          <li>
+            <a href="#cortometraje"><b>06</b> Corto</a>
+          </li>
+          <li>
+            <a href="#detras"><b>07</b> Detrás</a>
+          </li>
+          <li>
+            <a href="#habitos"><b>08</b> Hábitos</a>
+          </li>
+          <li>
+            <a href="#voces"><b>09</b> Voces</a>
+          </li>
+          <li>
+            <a href="#reflexiones"><b>10</b> Reflexiones</a>
+          </li>
+          <li>
+            <a href="#ia"><b>11</b> IA</a>
+          </li>
+          <li>
+            <a href="#legado"><b>12</b> Legado</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-      <ul class="nav__menu" id="nav-menu">
-        <li><a href="#portada"><b>01</b> Portada</a></li>
-        <li><a href="#indice"><b>02</b> Índice</a></li>
-        <li><a href="#autores"><b>03</b> Autores</a></li>
-        <li><a href="#adn"><b>04</b> ADN</a></li>
-        <li><a href="#articulo"><b>05</b> Artículo</a></li>
-        <li><a href="#cortometraje"><b>06</b> Corto</a></li>
-        <li><a href="#detras"><b>07</b> Detrás</a></li>
-        <li><a href="#habitos"><b>08</b> Hábitos</a></li>
-        <li><a href="#voces"><b>09</b> Voces</a></li>
-        <li><a href="#reflexiones"><b>10</b> Reflexiones</a></li>
-        <li><a href="#ia"><b>11</b> IA</a></li>
-        <li><a href="#legado"><b>12</b> Legado</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- ============================================================
+    <main>
+      <!-- ============================================================
          01 · PORTADA — NUESTRA IDENTIDAD
          ============================================================ -->
-    <section id="portada" class="cover" aria-label="Portada">
-      <!-- 🖼️ Imagen principal de portada: img/portada/portada.jpg (horizontal, mín. 1600px de ancho) -->
-      <div class="media cover__bg" data-label="Imagen de portada">
-        <img src="img/portada/portada.jpg" alt="Imagen de portada de la revista Acero Vivo">
-      </div>
-      <div class="cover__shade" aria-hidden="true"></div>
-
-      <div class="cover__inner">
-        <div class="cover__top">
-          <span class="sticker sticker--yellow">Edición Nº 01</span>
-          <span class="cover__date">3 de diciembre de 2026</span>
+      <section id="portada" class="cover" aria-label="Portada">
+        <!-- 🖼️ Imagen principal de portada: img/portada/portada.jpg (horizontal, mín. 1600px de ancho) -->
+        <div class="media cover__bg" data-label="Imagen de portada">
+          <img
+            src="img/portada/portada.jpg"
+            alt="Imagen de portada de la revista Acero Vivo"
+          />
         </div>
+        <div class="cover__shade" aria-hidden="true"></div>
 
-        <h1 class="cover__title">Acero Vivo</h1>
-        <p class="cover__slogan">Fuerza que une, temple que resiste.</p>
+        <div class="cover__inner">
+          <div class="cover__top">
+            <span class="sticker sticker--yellow">Edición Nº 01</span>
+            <span class="cover__date">3 de diciembre de 2026</span>
+          </div>
 
-        <!-- ✏️ Titulares de portada: cada uno enlaza a su sección -->
-        <ul class="cover__headlines">
-          <li><a href="#articulo"><span class="tag">Artículo central</span>Liderazgo que transforma</a></li>
-          <li><a href="#cortometraje"><span class="tag">Cortometraje</span>No es falta de interés: lo que no vemos en un equipo</a></li>
-          <li><a href="#habitos"><span class="tag">Hábitos</span>Los 7 hábitos, forjados en equipo</a></li>
-          <li><a href="#voces"><span class="tag">Entrevistas</span>Cuatro voces, un solo acero</a></li>
-        </ul>
+          <h1 class="cover__title">Acero Vivo</h1>
+          <p class="cover__slogan">Fuerza que une, temple que resiste.</p>
 
-        <footer class="cover__foot">
-          <span><b>Equipo:</b> Titanes de Acero</span>
-          <span><b>Curso:</b> Trabajo en Equipo y Liderazgo</span>
-          <span><b>Universidad:</b> Universidad Tecnológica de Panamá</span>
-        </footer>
-      </div>
-    </section>
-    <!-- ===== FIN 01 · PORTADA ===== -->
+          <!-- ✏️ Titulares de portada: cada uno enlaza a su sección -->
+          <ul class="cover__headlines">
+            <li>
+              <a href="#articulo"
+                ><span class="tag">Artículo central</span>Liderazgo que
+                transforma</a
+              >
+            </li>
+            <li>
+              <a href="#cortometraje"
+                ><span class="tag">Cortometraje</span>No es falta de interés: lo
+                que no vemos en un equipo</a
+              >
+            </li>
+            <li>
+              <a href="#habitos"
+                ><span class="tag">Hábitos</span>Los 7 hábitos, forjados en
+                equipo</a
+              >
+            </li>
+            <li>
+              <a href="#voces"
+                ><span class="tag">Entrevistas</span>Cuatro voces, un solo
+                acero</a
+              >
+            </li>
+          </ul>
 
+          <footer class="cover__foot">
+            <span><b>Equipo:</b> Titanes de Acero</span>
+            <span><b>Curso:</b> Trabajo en Equipo y Liderazgo</span>
+            <span><b>Universidad:</b> Universidad Tecnológica de Panamá</span>
+          </footer>
+        </div>
+      </section>
+      <!-- ===== FIN 01 · PORTADA ===== -->
 
-    <!-- ============================================================
+      <!-- ============================================================
          02 · ÍNDICE INTERACTIVO Y CARTA EDITORIAL
          ============================================================ -->
-    <section id="indice" class="section" style="--accent: var(--teal); --accent-ink: var(--teal-ink);">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">02</span>
-          <p class="section__kicker">En esta edición</p>
-          <h2 class="section__title">Índice <span class="marker">interactivo</span></h2>
-        </header>
+      <section
+        id="indice"
+        class="section"
+        style="--accent: var(--teal); --accent-ink: var(--teal-ink)"
+      >
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">02</span>
+            <p class="section__kicker">En esta edición</p>
+            <h2 class="section__title">
+              Índice <span class="marker">interactivo</span>
+            </h2>
+          </header>
 
-        <ol class="toc reveal">
-          <li><a href="#portada"><span class="toc__n">01</span><span class="toc__t">Portada</span><span class="toc__d">Nuestra identidad</span></a></li>
-          <li><a href="#indice"><span class="toc__n">02</span><span class="toc__t">Índice y carta editorial</span><span class="toc__d">Bienvenida del comité editorial</span></a></li>
-          <li><a href="#autores"><span class="toc__n">03</span><span class="toc__t">Conociendo a los autores</span><span class="toc__d">Las personas detrás de la revista</span></a></li>
-          <li><a href="#adn"><span class="toc__n">04</span><span class="toc__t">Nuestro ADN colaborativo</span><span class="toc__d">Identidad, valores y acuerdos</span></a></li>
-          <li><a href="#articulo"><span class="toc__n">05</span><span class="toc__t">Liderazgo que transforma</span><span class="toc__d">Artículo central</span></a></li>
-          <li><a href="#cortometraje"><span class="toc__n">06</span><span class="toc__t">¡Luces, cámara… liderazgo!</span><span class="toc__d">Nuestro cortometraje</span></a></li>
-          <li><a href="#detras"><span class="toc__n">07</span><span class="toc__t">Detrás de cámaras</span><span class="toc__d">Así trabajamos</span></a></li>
-          <li><a href="#habitos"><span class="toc__n">08</span><span class="toc__t">Los siete hábitos en acción</span><span class="toc__d">Covey en la vida real</span></a></li>
-          <li><a href="#voces"><span class="toc__n">09</span><span class="toc__t">Voces del equipo</span><span class="toc__d">Lo que aprendimos unos de otros</span></a></li>
-          <li><a href="#reflexiones"><span class="toc__n">10</span><span class="toc__t">Mi antes y mi después</span><span class="toc__d">Reflexiones personales</span></a></li>
-          <li><a href="#ia"><span class="toc__n">11</span><span class="toc__t">Liderazgo e IA</span><span class="toc__d">Tecnología y trabajo colaborativo</span></a></li>
-          <li><a href="#legado"><span class="toc__n">12</span><span class="toc__t">Nuestro legado</span><span class="toc__d">Contraportada</span></a></li>
-        </ol>
+          <ol class="toc reveal">
+            <li>
+              <a href="#portada"
+                ><span class="toc__n">01</span
+                ><span class="toc__t">Portada</span
+                ><span class="toc__d">Nuestra identidad</span></a
+              >
+            </li>
+            <li>
+              <a href="#indice"
+                ><span class="toc__n">02</span
+                ><span class="toc__t">Índice y carta editorial</span
+                ><span class="toc__d">Bienvenida del comité editorial</span></a
+              >
+            </li>
+            <li>
+              <a href="#autores"
+                ><span class="toc__n">03</span
+                ><span class="toc__t">Conociendo a los autores</span
+                ><span class="toc__d"
+                  >Las personas detrás de la revista</span
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#adn"
+                ><span class="toc__n">04</span
+                ><span class="toc__t">Nuestro ADN colaborativo</span
+                ><span class="toc__d">Identidad, valores y acuerdos</span></a
+              >
+            </li>
+            <li>
+              <a href="#articulo"
+                ><span class="toc__n">05</span
+                ><span class="toc__t">Liderazgo que transforma</span
+                ><span class="toc__d">Artículo central</span></a
+              >
+            </li>
+            <li>
+              <a href="#cortometraje"
+                ><span class="toc__n">06</span
+                ><span class="toc__t">¡Luces, cámara… liderazgo!</span
+                ><span class="toc__d">Nuestro cortometraje</span></a
+              >
+            </li>
+            <li>
+              <a href="#detras"
+                ><span class="toc__n">07</span
+                ><span class="toc__t">Detrás de cámaras</span
+                ><span class="toc__d">Así trabajamos</span></a
+              >
+            </li>
+            <li>
+              <a href="#habitos"
+                ><span class="toc__n">08</span
+                ><span class="toc__t">Los siete hábitos en acción</span
+                ><span class="toc__d">Covey en la vida real</span></a
+              >
+            </li>
+            <li>
+              <a href="#voces"
+                ><span class="toc__n">09</span
+                ><span class="toc__t">Voces del equipo</span
+                ><span class="toc__d">Lo que aprendimos unos de otros</span></a
+              >
+            </li>
+            <li>
+              <a href="#reflexiones"
+                ><span class="toc__n">10</span
+                ><span class="toc__t">Mi antes y mi después</span
+                ><span class="toc__d">Reflexiones personales</span></a
+              >
+            </li>
+            <li>
+              <a href="#ia"
+                ><span class="toc__n">11</span
+                ><span class="toc__t">Liderazgo e IA</span
+                ><span class="toc__d"
+                  >Tecnología y trabajo colaborativo</span
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#legado"
+                ><span class="toc__n">12</span
+                ><span class="toc__t">Nuestro legado</span
+                ><span class="toc__d">Contraportada</span></a
+              >
+            </li>
+          </ol>
 
-        <!-- CARTA EDITORIAL — Extensión sugerida: 150 a 250 palabras.
+          <!-- CARTA EDITORIAL — Extensión sugerida: 150 a 250 palabras.
              Debe sonar a editorial de revista, NO a introducción académica. -->
-        <article class="editorial reveal">
-          <p class="editorial__label">Carta editorial</p>
-          <h3 class="editorial__title">Estimados lectores</h3>
-          <p class="editorial__hello">Queridos lectores y futuras generaciones:</p>
-          <p>Acero Vivo nació de una tarea, pero terminó siendo mucho más que eso. Somos cuatro estudiantes de la UTP que, entre proyectos pesados, descubrimos algo clave: nadie sobrevive trabajando solo. Como Titanes de Acero entendimos que ser un buen equipo no significa que todo salga perfecto a la primera, sino saber levantarse juntos cuando las cosas se complican. Por eso quisimos dejar una huella: que quien nos lea sepa que aquí hubo un equipo que se organizó, se equivocó, se levantó y terminó lo que empezó.</p>
-          <p>En estas páginas van a encontrar una guía real y sin rodeos sobre cómo trabajar en equipo: los 7 hábitos de Covey con ejemplos reales, un cortometraje hecho por nosotros, el detrás de cámaras de cómo lo logramos, las voces de cada integrante y una reflexión sobre el liderazgo en tiempos de inteligencia artificial. Todo está pensado para que lo apliquen desde ya en sus propios grupos de estudio o proyectos.</p>
-          <p>Nuestro mensaje es claro: liderar no es mandar, es sumar, y la resiliencia es una habilidad colectiva que se entrena y se comparte. Un equipo no se hace perfecto, se hace fuerte: con paciencia, con las ideas de todos y con ganas de llegar juntos a la meta. Como el acero, que se forja en el fuego y sale más resistente.</p>
-          <p class="editorial__sign">— Comité editorial, Titanes de Acero</p>
-        </article>
-      </div>
-    </section>
-    <!-- ===== FIN 02 · ÍNDICE Y CARTA EDITORIAL ===== -->
+          <article class="editorial reveal">
+            <p class="editorial__label">Carta editorial</p>
+            <h3 class="editorial__title">Estimados lectores</h3>
+            <p class="editorial__hello">
+              Queridos lectores y futuras generaciones:
+            </p>
+            <p>
+              Acero Vivo nació de una tarea, pero terminó siendo mucho más que
+              eso. Somos cuatro estudiantes de la UTP que, entre proyectos
+              pesados, descubrimos algo clave: nadie sobrevive trabajando solo.
+              Como Titanes de Acero entendimos que ser un buen equipo no
+              significa que todo salga perfecto a la primera, sino saber
+              levantarse juntos cuando las cosas se complican. Por eso quisimos
+              dejar una huella: que quien nos lea sepa que aquí hubo un equipo
+              que se organizó, se equivocó, se levantó y terminó lo que empezó.
+            </p>
+            <p>
+              En estas páginas van a encontrar una guía real y sin rodeos sobre
+              cómo trabajar en equipo: los 7 hábitos de Covey con ejemplos
+              reales, un cortometraje hecho por nosotros, el detrás de cámaras
+              de cómo lo logramos, las voces de cada integrante y una reflexión
+              sobre el liderazgo en tiempos de inteligencia artificial. Todo
+              está pensado para que lo apliquen desde ya en sus propios grupos
+              de estudio o proyectos.
+            </p>
+            <p>
+              Nuestro mensaje es claro: liderar no es mandar, es sumar, y la
+              resiliencia es una habilidad colectiva que se entrena y se
+              comparte. Un equipo no se hace perfecto, se hace fuerte: con
+              paciencia, con las ideas de todos y con ganas de llegar juntos a
+              la meta. Como el acero, que se forja en el fuego y sale más
+              resistente.
+            </p>
+            <p class="editorial__sign">— Comité editorial, Titanes de Acero</p>
+          </article>
+        </div>
+      </section>
+      <!-- ===== FIN 02 · ÍNDICE Y CARTA EDITORIAL ===== -->
 
-
-    <!-- ============================================================
+      <!-- ============================================================
          03 · CONOCIENDO A LOS AUTORES
          Tarjetas que se voltean. Para agregar o quitar un integrante,
          copia o borra un bloque completo, desde "INTEGRANTE N" hasta "FIN INTEGRANTE N".
          ============================================================ -->
-    <section id="autores" class="section section--tint" style="--accent: var(--coral); --accent-ink: var(--coral-ink);">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">03</span>
-          <p class="section__kicker">Las personas detrás de la revista</p>
-          <h2 class="section__title">Conociendo a los <span class="marker">autores</span></h2>
-          <p class="section__lead">Pasa el cursor o toca cada tarjeta para conocer más.</p>
-        </header>
+      <section
+        id="autores"
+        class="section section--tint"
+        style="--accent: var(--coral); --accent-ink: var(--coral-ink)"
+      >
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">03</span>
+            <p class="section__kicker">Las personas detrás de la revista</p>
+            <h2 class="section__title">
+              Conociendo a los <span class="marker">autores</span>
+            </h2>
+            <p class="section__lead">
+              Pasa el cursor o toca cada tarjeta para conocer más.
+            </p>
+          </header>
 
-        <div class="team-grid">
-
-          <!-- INTEGRANTE 1 -->
-          <div class="flip reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Ver más sobre Diego Jones">
-            <div class="flip__inner">
-              <div class="flip__face flip__front">
-                <div class="media media--portrait" data-label="Foto aquí">
-                  <img src="img/autores/integrante1.jpg" alt="Fotografía de Diego Jones" loading="lazy">
+          <div class="team-grid">
+            <!-- INTEGRANTE 1 -->
+            <div
+              class="flip reveal"
+              tabindex="0"
+              role="button"
+              aria-pressed="false"
+              aria-label="Ver más sobre Diego Jones"
+            >
+              <div class="flip__inner">
+                <div class="flip__face flip__front">
+                  <div class="media media--portrait" data-label="Foto aquí">
+                    <img
+                      src="img/autores/integrante1.jpg"
+                      alt="Fotografía de Diego Jones"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="author__name">Diego Jones</h3>
+                  <p class="author__role">Líder</p>
+                  <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
                 </div>
-                <h3 class="author__name">Diego Jones</h3>
-                <p class="author__role">Líder</p>
-                <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
-              </div>
-              <div class="flip__face flip__back">
-                <p class="author__label">Mi fortaleza</p>
-                <p class="author__strength author__strength--long">Soy creativo, me considero buen líder y me gusta aportar ideas. También tengo facilidad para organizar al equipo y mantener la meta a la vista, para que todo salga bien hecho.</p>
-                <p class="author__label">¿Qué significa para mí trabajar en equipo?</p>
-                <blockquote class="author__quote">«Trabajar en equipo es que cada quien ponga lo suyo para que el equipo funcione como uno solo y llegue al punto común: cumplir la meta, juntos.»</blockquote>
+                <div class="flip__face flip__back">
+                  <p class="author__label">Mi fortaleza</p>
+                  <p class="author__strength author__strength--long">
+                    Soy creativo, me considero buen líder y me gusta aportar
+                    ideas. También tengo facilidad para organizar al equipo y
+                    mantener la meta a la vista, para que todo salga bien hecho.
+                  </p>
+                  <p class="author__label">
+                    ¿Qué significa para mí trabajar en equipo?
+                  </p>
+                  <blockquote class="author__quote">
+                    «Trabajar en equipo es que cada quien ponga lo suyo para que
+                    el equipo funcione como uno solo y llegue al punto común:
+                    cumplir la meta, juntos.»
+                  </blockquote>
+                </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 1 -->
+            <!-- FIN INTEGRANTE 1 -->
 
-          <!-- INTEGRANTE 2 -->
-          <div class="flip reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Ver más sobre Alexander Aguilar">
-            <div class="flip__inner">
-              <div class="flip__face flip__front">
-                <div class="media media--portrait" data-label="Foto aquí">
-                  <img src="img/autores/integrante2.jpg" alt="Fotografía de Alexander Aguilar" loading="lazy">
+            <!-- INTEGRANTE 2 -->
+            <div
+              class="flip reveal"
+              tabindex="0"
+              role="button"
+              aria-pressed="false"
+              aria-label="Ver más sobre Alexander Aguilar"
+            >
+              <div class="flip__inner">
+                <div class="flip__face flip__front">
+                  <div class="media media--portrait" data-label="Foto aquí">
+                    <img
+                      src="img/autores/integrante2.jpg"
+                      alt="Fotografía de Alexander Aguilar"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="author__name">Alexander Aguilar</h3>
+                  <p class="author__role">Escritor</p>
+                  <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
                 </div>
-                <h3 class="author__name">Alexander Aguilar</h3>
-                <p class="author__role">Escritor</p>
-                <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
-              </div>
-              <div class="flip__face flip__back">
-                <p class="author__label">Mi fortaleza</p>
-                <p class="author__strength">[FORTALEZA PERSONAL 2]</p>
-                <p class="author__label">¿Qué significa para mí trabajar en equipo?</p>
-                <blockquote class="author__quote">«[FRASE ORIGINAL DEL INTEGRANTE 2]»</blockquote>
+                <div class="flip__face flip__back">
+                  <p class="author__label">Mi fortaleza</p>
+                  <p class="author__strength">Enfocado y de actitud abierta</p>
+                  <p class="author__label">
+                    ¿Qué significa para mí trabajar en equipo?
+                  </p>
+                  <blockquote class="author__quote">
+                    «Trabajar en equipo suena complicado, pero lo mejor es
+                    encontrar el enfoque del grupo: que cada uno ayude y
+                    colabore con la parte que le corresponde, y que esté
+                    dispuesto a recibir retroalimentación para hacer un mejor
+                    trabajo.»
+                  </blockquote>
+                </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 2 -->
+            <!-- FIN INTEGRANTE 2 -->
 
-          <!-- INTEGRANTE 3 -->
-          <div class="flip reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Ver más sobre Diogo Munoz">
-            <div class="flip__inner">
-              <div class="flip__face flip__front">
-                <div class="media media--portrait" data-label="Foto aquí">
-                  <img src="img/autores/integrante3.jpg" alt="Fotografía de Diogo Munoz" loading="lazy">
+            <!-- INTEGRANTE 3 -->
+            <div
+              class="flip reveal"
+              tabindex="0"
+              role="button"
+              aria-pressed="false"
+              aria-label="Ver más sobre Diogo Muñoz"
+            >
+              <div class="flip__inner">
+                <div class="flip__face flip__front">
+                  <div class="media media--portrait" data-label="Foto aquí">
+                    <img
+                      src="img/autores/integrante3.jpg"
+                      alt="Fotografía de Diogo Muñoz"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="author__name">Diogo Muñoz</h3>
+                  <p class="author__role">Director de video</p>
+                  <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
                 </div>
-                <h3 class="author__name">Diogo Munoz</h3>
-                <p class="author__role">Director de video</p>
-                <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
-              </div>
-              <div class="flip__face flip__back">
-                <p class="author__label">Mi fortaleza</p>
-                <p class="author__strength">[FORTALEZA PERSONAL 3]</p>
-                <p class="author__label">¿Qué significa para mí trabajar en equipo?</p>
-                <blockquote class="author__quote">«[FRASE ORIGINAL DEL INTEGRANTE 3]»</blockquote>
+                <div class="flip__face flip__back">
+                  <p class="author__label">Mi fortaleza</p>
+                  <p class="author__strength author__strength--long">
+                    La paciencia, acompañada de la capacidad de observar,
+                    analizar y buscar soluciones. Me considero una persona
+                    curiosa, dispuesta a aprender y mejorar, incluso cuando algo
+                    representa una dificultad.
+                  </p>
+                  <p class="author__label">
+                    ¿Qué significa para mí trabajar en equipo?
+                  </p>
+                  <blockquote class="author__quote">
+                    «Es una forma de lograr que algo que ya puede ser bueno se
+                    convierta en algo fantástico gracias a las ideas,
+                    habilidades y aportes de cada integrante. Cada persona tiene
+                    algo diferente que aportar y, trabajando juntos, conseguimos
+                    un resultado que individualmente sería más difícil de
+                    alcanzar.»
+                  </blockquote>
+                </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 3 -->
+            <!-- FIN INTEGRANTE 3 -->
 
-          <!-- INTEGRANTE 4 -->
-          <div class="flip reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Ver más sobre Edir Martínez">
-            <div class="flip__inner">
-              <div class="flip__face flip__front">
-                <div class="media media--portrait" data-label="Foto aquí">
-                  <img src="img/autores/integrante4.jpg" alt="Fotografía de Edir Martínez" loading="lazy">
+            <!-- INTEGRANTE 4 -->
+            <div
+              class="flip reveal"
+              tabindex="0"
+              role="button"
+              aria-pressed="false"
+              aria-label="Ver más sobre Edir Martínez"
+            >
+              <div class="flip__inner">
+                <div class="flip__face flip__front">
+                  <div class="media media--portrait" data-label="Foto aquí">
+                    <img
+                      src="img/autores/integrante4.jpg"
+                      alt="Fotografía de Edir Martínez"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="author__name">Edir Martínez</h3>
+                  <p class="author__role">Desarrollador de la revista web</p>
+                  <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
                 </div>
-                <h3 class="author__name">Edir Martínez</h3>
-                <p class="author__role">Desarrollador de la revista web</p>
-                <span class="flip__hint" aria-hidden="true">↻ Voltear</span>
-              </div>
-              <div class="flip__face flip__back">
-                <p class="author__label">Mi fortaleza</p>
-                <p class="author__strength">Adaptabilidad</p>
-                <p class="author__label">¿Qué significa para mí trabajar en equipo?</p>
-                <blockquote class="author__quote">«Es un reto. Trabajar en equipo representa más dificultad que trabajar de manera individual, pero tiene resultados más significativos si se consigue implementar apropiadamente.»</blockquote>
+                <div class="flip__face flip__back">
+                  <p class="author__label">Mi fortaleza</p>
+                  <p class="author__strength">Adaptabilidad</p>
+                  <p class="author__label">
+                    ¿Qué significa para mí trabajar en equipo?
+                  </p>
+                  <blockquote class="author__quote">
+                    «Es un reto. Trabajar en equipo representa más dificultad
+                    que trabajar de manera individual, pero tiene resultados más
+                    significativos si se consigue implementar apropiadamente.»
+                  </blockquote>
+                </div>
               </div>
             </div>
+            <!-- FIN INTEGRANTE 4 -->
           </div>
-          <!-- FIN INTEGRANTE 4 -->
-
         </div>
-      </div>
-    </section>
-    <!-- ===== FIN 03 · CONOCIENDO A LOS AUTORES ===== -->
+      </section>
+      <!-- ===== FIN 03 · CONOCIENDO A LOS AUTORES ===== -->
 
-
-    <!-- ============================================================
+      <!-- ============================================================
          04 · NUESTRO ADN COLABORATIVO
          ============================================================ -->
-    <section id="adn" class="section" style="--accent: var(--violet); --accent-ink: var(--violet-ink);">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">04</span>
-          <p class="section__kicker">Quiénes somos como equipo</p>
-          <h2 class="section__title">Nuestro ADN <span class="marker">colaborativo</span></h2>
-        </header>
+      <section
+        id="adn"
+        class="section"
+        style="--accent: var(--violet); --accent-ink: var(--violet-ink)"
+      >
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">04</span>
+            <p class="section__kicker">Quiénes somos como equipo</p>
+            <h2 class="section__title">
+              Nuestro ADN <span class="marker">colaborativo</span>
+            </h2>
+          </header>
 
-        <!-- Identidad del equipo -->
-        <div class="identity reveal">
-          <!-- 🖼️ Logo del equipo: img/portada/logo.png (cuadrado) -->
-          <div class="media media--square identity__logo" data-label="Logo del equipo">
-            <img src="img/portada/logo.png" alt="Logo del equipo Titanes de Acero" loading="lazy">
+          <!-- Identidad del equipo -->
+          <div class="identity reveal">
+            <!-- 🖼️ Logo del equipo: img/portada/logo.png (cuadrado) -->
+            <div
+              class="media media--square identity__logo"
+              data-label="Logo del equipo"
+            >
+              <img
+                src="img/portada/logo.jpg"
+                alt="Logo del equipo Titanes de Acero"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p class="eyebrow">Nombre del equipo</p>
+              <h3 class="identity__name">Titanes de Acero</h3>
+              <p class="identity__meaning">
+                <b>¿Por qué este nombre?</b> Los titanes representan la grandeza
+                de espíritu y la ambición de superar cualquier obstáculo; el
+                acero, la dureza y la capacidad de soportar cualquier golpe.
+              </p>
+              <p class="identity__motto">“Inquebrantables juntos”</p>
+            </div>
           </div>
-          <div>
-            <p class="eyebrow">Nombre del equipo</p>
-            <h3 class="identity__name">Titanes de Acero</h3>
-            <p class="identity__meaning"><b>¿Por qué este nombre?</b> Los titanes representan la grandeza de espíritu y la ambición de superar cualquier obstáculo; el acero, la dureza y la capacidad de soportar cualquier golpe.</p>
-            <p class="identity__motto">“Inquebrantables juntos”</p>
+
+          <!-- Valores compartidos (máximo 3) -->
+          <h3 class="subhead reveal">Valores compartidos</h3>
+          <ul class="chips reveal">
+            <li class="chip">
+              <span class="chip__icon" aria-hidden="true">🛡️</span
+              ><b>Resiliencia</b
+              ><span
+                >Es saber aguantar los golpes y seguir de pie. En la U siempre
+                hay imprevistos, pero nosotros convertimos el estrés y los
+                tropezones en aprendizaje para salir más fuertes y unidos sin
+                perder el foco.</span
+              >
+            </li>
+            <li class="chip">
+              <span class="chip__icon" aria-hidden="true">🔄</span
+              ><b>Adaptabilidad</b
+              ><span
+                >Es tener la mente abierta para cambiar de plan sobre la marcha.
+                Si algo no sale como esperábamos, movemos las fichas y ajustamos
+                roles; ser de acero también significa saber doblarse sin
+                romperse.</span
+              >
+            </li>
+            <li class="chip">
+              <span class="chip__icon" aria-hidden="true">🤝</span
+              ><b>Solidaridad</b
+              ><span
+                >Es cubrirnos las espaldas siempre. Si un compañero está
+                colapsado con exámenes o pasando un mal rato, el resto mete el
+                hombro y sostiene el ritmo para que nadie se quede atrás.</span
+              >
+            </li>
+          </ul>
+
+          <!-- Roles y responsabilidades (una tarjeta por integrante) -->
+          <h3 class="subhead reveal">Roles y responsabilidades</h3>
+          <div class="team-grid team-grid--roles">
+            <!-- INTEGRANTE 1 -->
+            <article class="role-card reveal">
+              <p class="role-card__role">Líder</p>
+              <h4 class="role-card__name">Diego Jones</h4>
+              <p>
+                Coordina al equipo, las entregas y la información de Moodle.
+              </p>
+            </article>
+            <!-- INTEGRANTE 2 -->
+            <article class="role-card reveal">
+              <p class="role-card__role">Escritor</p>
+              <h4 class="role-card__name">Alexander Aguilar</h4>
+              <p>Redacta los contenidos de la revista.</p>
+            </article>
+            <!-- INTEGRANTE 3 -->
+            <article class="role-card reveal">
+              <p class="role-card__role">Director de video</p>
+              <h4 class="role-card__name">Diogo Muñoz</h4>
+              <p>
+                Dirige el cortometraje y redacta el guion del video y del
+                artículo sobre resiliencia.
+              </p>
+            </article>
+            <!-- INTEGRANTE 4 -->
+            <article class="role-card reveal">
+              <p class="role-card__role">Desarrollador de la revista web</p>
+              <h4 class="role-card__name">Edir Martínez</h4>
+              <p>
+                Desarrollo e implementación de la plataforma web de la revista.
+              </p>
+            </article>
           </div>
+
+          <div class="two-col">
+            <!-- Acuerdos para trabajar juntos -->
+            <div class="contract reveal">
+              <h3 class="subhead">Nuestro contrato de equipo</h3>
+              <ul class="checklist">
+                <li>
+                  <b>Presencia activa en reuniones.</b> Cuando nos conectamos
+                  por Meet o nos juntamos en la U, dejamos el celular a un lado.
+                  Venimos con ganas de aportar, escuchar de verdad y meterle
+                  cabeza al proyecto.
+                </li>
+                <li>
+                  <b>Flexibilidad ante los cambios.</b> Cero aferrarse por
+                  orgullo. Si toca cambiar una sección o darle otro giro a la
+                  revista porque falta material o tiempo, lo aceptamos sin drama
+                  y buscamos la mejor salida.
+                </li>
+                <li>
+                  <b>Comunicación sin suposiciones.</b> Prohibido desaparecer
+                  del grupo de WhatsApp. Si alguien tiene dudas, un lío personal
+                  o ve que no llega a la entrega, avisa de una vez; pedir ayuda
+                  a tiempo nos salva de correr a última hora.
+                </li>
+              </ul>
+              <p class="contract__sign">
+                Firmado por: Diego Jones, Alexander Aguilar, Diogo Muñoz y Edir
+                Martínez
+              </p>
+            </div>
+
+            <!-- Fortalezas colectivas -->
+            <div class="reveal">
+              <h3 class="subhead">Fortalezas colectivas</h3>
+              <ul class="strengths">
+                <li>
+                  <span aria-hidden="true">🧠</span
+                  ><span class="strengths__text"
+                    ><b>Inteligencia colectiva.</b> Nuestras mejores ideas nacen
+                    cuando juntamos cabezas. En nuestras lluvias de ideas, lo
+                    que empieza como un comentario suelto termina convirtiéndose
+                    en la mejor sección de la revista gracias al aporte de
+                    todos.</span
+                  >
+                </li>
+                <li>
+                  <span aria-hidden="true">💪</span
+                  ><span class="strengths__text"
+                    ><b>Compromiso compartido.</b> Aquí nadie dice «ya terminé
+                    mi parte, suerte». El trabajo no se acaba hasta que la
+                    revista completa está lista y publicada; si sale bien,
+                    ganamos todos.</span
+                  >
+                </li>
+                <li>
+                  <span aria-hidden="true">⚡</span
+                  ><span class="strengths__text"
+                    ><b>Enfoque en soluciones.</b> Cero perder tiempo buscando
+                    culpables cuando algo sale mal. Si se cae un archivo o hay
+                    un error, nuestra primera reacción siempre es decir: «ok,
+                    ¿cómo lo resolvemos ya?».</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Cómo tomamos decisiones (diagrama) -->
+          <h3 class="subhead reveal">Así tomamos decisiones</h3>
+          <ol class="flow reveal">
+            <li class="flow__step">
+              <span class="flow__n">1</span><b>Proponer</b
+              ><span
+                >Cualquier integrante lanza una idea sobre el tema, el diseño o
+                una solución para la revista sin miedo a que la juzguen; aquí
+                todo suma y se pone sobre la mesa.</span
+              >
+            </li>
+            <li class="flow__step">
+              <span class="flow__n">2</span><b>Debatir</b
+              ><span
+                >Analizamos juntos los pros, los contras y qué tan viable es
+                cada propuesta según el tiempo y los recursos que tenemos,
+                escuchando todos los puntos de vista con respeto.</span
+              >
+            </li>
+            <li class="flow__step">
+              <span class="flow__n">3</span><b>Votar</b
+              ><span
+                >Si no llegamos a un consenso natural, hacemos una votación
+                rápida y democrática; la opción con más votos gana y todo el
+                grupo la respalda como propia, sin dramas.</span
+              >
+            </li>
+            <li class="flow__step">
+              <span class="flow__n">4</span><b>Ejecutar</b
+              ><span
+                >Nos repartimos las tareas de una vez por todas, ponemos fechas
+                límite reales y nos ponemos manos a la obra para llevar esa
+                decisión a la pantalla.</span
+              >
+            </li>
+          </ol>
+
+          <!-- 🖼️ Infografía o foto opcional: img/portada/infografia.jpg -->
+          <figure class="figure reveal">
+            <div
+              class="media media--wide"
+              data-label="Infografía o foto del equipo"
+            >
+              <img
+                src="img/portada/infografia.jpg"
+                alt="Captura de la reunión del equipo Titanes de Acero por Google Meet"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Logo de nuestro grupo ilustrando el proposito de nuestra revista.
+            </figcaption>
+          </figure>
         </div>
+      </section>
+      <!-- ===== FIN 04 · NUESTRO ADN COLABORATIVO ===== -->
 
-        <!-- Valores compartidos (máximo 3) -->
-        <h3 class="subhead reveal">Valores compartidos</h3>
-        <ul class="chips reveal">
-          <li class="chip"><span class="chip__icon" aria-hidden="true">🛡️</span><b>Resiliencia</b><span>Es saber aguantar los golpes y seguir de pie. En la U siempre hay imprevistos, pero nosotros convertimos el estrés y los tropezones en aprendizaje para salir más fuertes y unidos sin perder el foco.</span></li>
-          <li class="chip"><span class="chip__icon" aria-hidden="true">🔄</span><b>Adaptabilidad</b><span>Es tener la mente abierta para cambiar de plan sobre la marcha. Si algo no sale como esperábamos, movemos las fichas y ajustamos roles; ser de acero también significa saber doblarse sin romperse.</span></li>
-          <li class="chip"><span class="chip__icon" aria-hidden="true">🤝</span><b>Solidaridad</b><span>Es cubrirnos las espaldas siempre. Si un compañero está colapsado con exámenes o pasando un mal rato, el resto mete el hombro y sostiene el ritmo para que nadie se quede atrás.</span></li>
-        </ul>
-
-        <!-- Roles y responsabilidades (una tarjeta por integrante) -->
-        <h3 class="subhead reveal">Roles y responsabilidades</h3>
-        <div class="team-grid team-grid--roles">
-          <!-- INTEGRANTE 1 -->
-          <article class="role-card reveal">
-            <p class="role-card__role">Líder</p>
-            <h4 class="role-card__name">Diego Jones</h4>
-            <p>Coordina al equipo, las entregas y la información de Moodle.</p>
-          </article>
-          <!-- INTEGRANTE 2 -->
-          <article class="role-card reveal">
-            <p class="role-card__role">Escritor</p>
-            <h4 class="role-card__name">Alexander Aguilar</h4>
-            <p>Redacta los contenidos de la revista.</p>
-          </article>
-          <!-- INTEGRANTE 3 -->
-          <article class="role-card reveal">
-            <p class="role-card__role">Director de video</p>
-            <h4 class="role-card__name">Diogo Munoz</h4>
-            <p>Dirige el cortometraje y redacta el guion del video y del artículo sobre resiliencia.</p>
-          </article>
-          <!-- INTEGRANTE 4 -->
-          <article class="role-card reveal">
-            <p class="role-card__role">Desarrollador de la revista web</p>
-            <h4 class="role-card__name">Edir Martínez</h4>
-            <p>Desarrollo e implementación de la plataforma web de la revista.</p>
-          </article>
-        </div>
-
-        <div class="two-col">
-          <!-- Acuerdos para trabajar juntos -->
-          <div class="contract reveal">
-            <h3 class="subhead">Nuestro contrato de equipo</h3>
-            <ul class="checklist">
-              <li><b>Presencia activa en reuniones.</b> Cuando nos conectamos por Meet o nos juntamos en la U, dejamos el celular a un lado. Venimos con ganas de aportar, escuchar de verdad y meterle cabeza al proyecto.</li>
-              <li><b>Flexibilidad ante los cambios.</b> Cero aferrarse por orgullo. Si toca cambiar una sección o darle otro giro a la revista porque falta material o tiempo, lo aceptamos sin drama y buscamos la mejor salida.</li>
-              <li><b>Comunicación sin suposiciones.</b> Prohibido desaparecer del grupo de WhatsApp. Si alguien tiene dudas, un lío personal o ve que no llega a la entrega, avisa de una vez; pedir ayuda a tiempo nos salva de correr a última hora.</li>
-            </ul>
-            <p class="contract__sign">Firmado por: Diego Jones, Alexander Aguilar, Diogo Munoz y Edir Martínez</p>
-          </div>
-
-          <!-- Fortalezas colectivas -->
-          <div class="reveal">
-            <h3 class="subhead">Fortalezas colectivas</h3>
-            <ul class="strengths">
-              <li><span aria-hidden="true">🧠</span><span class="strengths__text"><b>Inteligencia colectiva.</b> Nuestras mejores ideas nacen cuando juntamos cabezas. En nuestras lluvias de ideas, lo que empieza como un comentario suelto termina convirtiéndose en la mejor sección de la revista gracias al aporte de todos.</span></li>
-              <li><span aria-hidden="true">💪</span><span class="strengths__text"><b>Compromiso compartido.</b> Aquí nadie dice «ya terminé mi parte, suerte». El trabajo no se acaba hasta que la revista completa está lista y publicada; si sale bien, ganamos todos.</span></li>
-              <li><span aria-hidden="true">⚡</span><span class="strengths__text"><b>Enfoque en soluciones.</b> Cero perder tiempo buscando culpables cuando algo sale mal. Si se cae un archivo o hay un error, nuestra primera reacción siempre es decir: «ok, ¿cómo lo resolvemos ya?».</span></li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Cómo tomamos decisiones (diagrama) -->
-        <h3 class="subhead reveal">Así tomamos decisiones</h3>
-        <ol class="flow reveal">
-          <li class="flow__step"><span class="flow__n">1</span><b>Proponer</b><span>Cualquier integrante lanza una idea sobre el tema, el diseño o una solución para la revista sin miedo a que la juzguen; aquí todo suma y se pone sobre la mesa.</span></li>
-          <li class="flow__step"><span class="flow__n">2</span><b>Debatir</b><span>Analizamos juntos los pros, los contras y qué tan viable es cada propuesta según el tiempo y los recursos que tenemos, escuchando todos los puntos de vista con respeto.</span></li>
-          <li class="flow__step"><span class="flow__n">3</span><b>Votar</b><span>Si no llegamos a un consenso natural, hacemos una votación rápida y democrática; la opción con más votos gana y todo el grupo la respalda como propia, sin dramas.</span></li>
-          <li class="flow__step"><span class="flow__n">4</span><b>Ejecutar</b><span>Nos repartimos las tareas de una vez por todas, ponemos fechas límite reales y nos ponemos manos a la obra para llevar esa decisión a la pantalla.</span></li>
-        </ol>
-
-        <!-- 🖼️ Infografía o foto opcional: img/portada/infografia.jpg -->
-        <figure class="figure reveal">
-          <div class="media media--wide" data-label="Infografía o foto del equipo">
-            <img src="img/portada/infografia.jpg" alt="Captura de la reunión del equipo Titanes de Acero por Google Meet" loading="lazy">
-          </div>
-          <figcaption>Reunión del equipo por Google Meet (28 de noviembre de 2026), donde definimos el nombre, la plataforma y los roles.</figcaption>
-        </figure>
-      </div>
-    </section>
-    <!-- ===== FIN 04 · NUESTRO ADN COLABORATIVO ===== -->
-
-
-    <!-- ============================================================
+      <!-- ============================================================
          05 · LIDERAZGO QUE TRANSFORMA — ARTÍCULO CENTRAL
          Extensión sugerida: 400 a 600 palabras. Contenido original,
          NO una recopilación de definiciones de internet.
          ============================================================ -->
-    <section id="articulo" class="section section--tint" style="--accent: var(--yellow); --accent-ink: var(--yellow-ink);">
-      <div class="container container--narrow">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">05</span>
-          <p class="section__kicker">Artículo central</p>
-          <h2 class="section__title">Liderazgo que <span class="marker">transforma</span></h2>
-        </header>
-
-        <article class="article reveal">
-          <header class="article__head">
-            <h3 class="article__title">Cuando el silencio esconde una batalla real</h3>
-            <p class="article__dek">En la universidad, es fácil etiquetar a alguien de “desinteresado” cuando baja el ritmo. Esta es la historia de cómo la empatía y un liderazgo atento transformaron un malentendido en verdadera resiliencia colectiva.</p>
-            <p class="article__byline">Por <b>Edir Martínez y Diogo Munoz</b> · 3 min de lectura</p>
+      <section
+        id="articulo"
+        class="section section--tint"
+        style="--accent: var(--yellow); --accent-ink: var(--yellow-ink)"
+      >
+        <div class="container container--narrow">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">05</span>
+            <p class="section__kicker">Artículo central</p>
+            <h2 class="section__title">
+              Liderazgo que <span class="marker">transforma</span>
+            </h2>
           </header>
 
-          <figure class="figure">
-            <div class="media media--wide" data-label="Imagen destacada">
-              <img src="img/portada/articulo.jpg" alt="Imagen ilustrativa del artículo «Cuando el silencio esconde una batalla real»" loading="lazy">
+          <article class="article reveal">
+            <header class="article__head">
+              <h3 class="article__title">
+                Cuando el silencio esconde una batalla real
+              </h3>
+              <p class="article__dek">
+                En la universidad, es fácil etiquetar a alguien de
+                “desinteresado” cuando baja el ritmo. Esta es la historia de
+                cómo la empatía y un liderazgo atento transformaron un
+                malentendido en verdadera resiliencia colectiva.
+              </p>
+              <p class="article__byline">
+                Por <b>Edir Martínez y Diogo Muñoz</b> · 3 min de lectura
+              </p>
+            </header>
+
+            <figure class="figure">
+              <div class="media media--wide" data-label="Imagen destacada">
+                <img
+                  src="img/portada/articulo.jpg"
+                  alt="Imagen ilustrativa del artículo «Cuando el silencio esconde una batalla real»"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>[PIE DE FOTO DEL ARTÍCULO]</figcaption>
+            </figure>
+
+            <div class="article__body">
+              <h4>La situación</h4>
+              <p class="dropcap">
+                En medio del desarrollo de un proyecto grupal, uno de los
+                integrantes empezó a apagar su cámara, responder en corto y
+                mostrarse apagado en las reuniones. Lo que el resto del equipo
+                no sabía era que atravesaba una crisis económica: sobrevivía con
+                menos de un dólar a la semana y, muchos días, apenas lograba
+                hacer una comida al día. El cansancio y la vergüenza lo llevaron
+                a aislarse, convencido de que contar su problema sería una carga
+                o una excusa barata frente a sus compañeros.
+              </p>
+              <p>
+                Sin conocer este contexto, otro integrante del equipo interpretó
+                esa baja energía como pura falta de compromiso y desinterés por
+                la nota. La tensión empezó a crecer en silencio, dividiendo al
+                grupo entre la frustración de quien sentía que la carga era
+                injusta y la culpa de quien apenas tenía fuerzas para seguir el
+                ritmo.
+              </p>
+
+              <h4>Desarrollo y análisis</h4>
+              <p>
+                Este caso refleja uno de los errores más comunes en el trabajo
+                colaborativo: juzgar la conducta sin conocer el contexto. Cuando
+                la presión académica sube, solemos asumir que todos parten desde
+                las mismas condiciones, olvidando que cada estudiante carga con
+                realidades distintas. El punto de quiebre llegó cuando el líder
+                del grupo decidió no ignorar las señales y, en lugar de lanzar
+                un reclamo público, abrió un espacio privado y seguro para
+                escuchar sin juzgar.
+              </p>
+
+              <blockquote class="pullquote">
+                “Un equipo resiliente no es el que exige que todos rindan al
+                cien por ciento todos los días, sino el que sabe sostener al
+                compañero que hoy solo puede dar el veinte.”
+              </blockquote>
+
+              <p>
+                Al conversar por separado con ambos integrantes, el líder aplicó
+                la verdadera resiliencia de equipo y la comunicación efectiva:
+                primero validó la situación del compañero en crisis para
+                quitarle el peso de la vergüenza, y luego ayudó al otro
+                integrante a cambiar la frustración por empatía. Entenderse no
+                resolvió de inmediato el problema económico, pero eliminó el
+                rencor y permitió redistribuir las tareas según las capacidades
+                reales de cada uno en ese momento.
+              </p>
+
+              <h4>Ejemplos en la vida universitaria y personal</h4>
+              <p>
+                En la vida universitaria, esto ocurre cada semestre cuando
+                alguien falla en una exposición porque trabaja de día para pagar
+                sus estudios o no tiene dinero para el transporte o los datos
+                móviles.
+              </p>
+              <p>
+                En el plano personal, pasa cuando un amigo se aleja no por falta
+                de cariño, sino porque atraviesa un cuadro de ansiedad o duelo
+                que no sabe cómo expresar.
+              </p>
+
+              <aside class="takeaways">
+                <h4>Enseñanzas y recomendaciones</h4>
+                <ul>
+                  <li>Pregunta antes de asumir.</li>
+                  <li>Habla sin miedo a ser una carga.</li>
+                  <li>Redistribuye con empatía.</li>
+                </ul>
+              </aside>
             </div>
-            <figcaption>[PIE DE FOTO DEL ARTÍCULO]</figcaption>
-          </figure>
+          </article>
+        </div>
+      </section>
+      <!-- ===== FIN 05 · LIDERAZGO QUE TRANSFORMA ===== -->
 
-          <div class="article__body">
-            <h4>La situación</h4>
-            <p class="dropcap">En medio del desarrollo de un proyecto grupal, uno de los integrantes empezó a apagar su cámara, responder en corto y mostrarse apagado en las reuniones. Lo que el resto del equipo no sabía era que atravesaba una crisis económica: sobrevivía con menos de un dólar a la semana y, muchos días, apenas lograba hacer una comida al día. El cansancio y la vergüenza lo llevaron a aislarse, convencido de que contar su problema sería una carga o una excusa barata frente a sus compañeros.</p>
-            <p>Sin conocer este contexto, otro integrante del equipo interpretó esa baja energía como pura falta de compromiso y desinterés por la nota. La tensión empezó a crecer en silencio, dividiendo al grupo entre la frustración de quien sentía que la carga era injusta y la culpa de quien apenas tenía fuerzas para seguir el ritmo.</p>
-
-            <h4>Desarrollo y análisis</h4>
-            <p>Este caso refleja uno de los errores más comunes en el trabajo colaborativo: juzgar la conducta sin conocer el contexto. Cuando la presión académica sube, solemos asumir que todos parten desde las mismas condiciones, olvidando que cada estudiante carga con realidades distintas. El punto de quiebre llegó cuando el líder del grupo decidió no ignorar las señales y, en lugar de lanzar un reclamo público, abrió un espacio privado y seguro para escuchar sin juzgar.</p>
-
-            <blockquote class="pullquote">“Un equipo resiliente no es el que exige que todos rindan al cien por ciento todos los días, sino el que sabe sostener al compañero que hoy solo puede dar el veinte.”</blockquote>
-
-            <p>Al conversar por separado con ambos integrantes, el líder aplicó la verdadera resiliencia de equipo y la comunicación efectiva: primero validó la situación del compañero en crisis para quitarle el peso de la vergüenza, y luego ayudó al otro integrante a cambiar la frustración por empatía. Entenderse no resolvió de inmediato el problema económico, pero eliminó el rencor y permitió redistribuir las tareas según las capacidades reales de cada uno en ese momento.</p>
-
-            <h4>Ejemplos en la vida universitaria y personal</h4>
-            <p>En la vida universitaria, esto ocurre cada semestre cuando alguien falla en una exposición porque trabaja de día para pagar sus estudios o no tiene dinero para el transporte o los datos móviles.</p>
-            <p>En el plano personal, pasa cuando un amigo se aleja no por falta de cariño, sino porque atraviesa un cuadro de ansiedad o duelo que no sabe cómo expresar.</p>
-
-            <aside class="takeaways">
-              <h4>Enseñanzas y recomendaciones</h4>
-              <ul>
-                <li>Pregunta antes de asumir.</li>
-                <li>Habla sin miedo a ser una carga.</li>
-                <li>Redistribuye con empatía.</li>
-              </ul>
-            </aside>
-          </div>
-        </article>
-      </div>
-    </section>
-    <!-- ===== FIN 05 · LIDERAZGO QUE TRANSFORMA ===== -->
-
-
-    <!-- ============================================================
+      <!-- ============================================================
          06 · ¡LUCES, CÁMARA… LIDERAZGO! — CORTOMETRAJE
          ============================================================ -->
-    <section id="cortometraje" class="section cinema">
-      <div class="filmstrip" aria-hidden="true"></div>
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">06</span>
-          <p class="section__kicker">🎬 La producción estrella de la revista</p>
-          <h2 class="section__title cinema__title">¡Luces, cámara… <span>liderazgo!</span></h2>
-        </header>
+      <section id="cortometraje" class="section cinema">
+        <div class="filmstrip" aria-hidden="true"></div>
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">06</span>
+            <p class="section__kicker">
+              🎬 La producción estrella de la revista
+            </p>
+            <h2 class="section__title cinema__title">
+              ¡Luces, cámara… <span>liderazgo!</span>
+            </h2>
+          </header>
 
-        <div class="cinema__grid">
-          <div class="cinema__info reveal">
-            <p class="cinema__premiere">Cortometraje</p>
-            <h3 class="cinema__film">No es falta de interés: lo que no vemos en un equipo</h3>
+          <div class="cinema__grid">
+            <div class="cinema__info reveal">
+              <p class="cinema__premiere">Cortometraje</p>
+              <h3 class="cinema__film">
+                No es falta de interés: lo que no vemos en un equipo
+              </h3>
 
-            <dl class="credits-sheet">
-              <div><dt>Duración</dt><dd>[DURACIÓN — máx. 3 min]</dd></div>
-              <div><dt>Dirección</dt><dd>Diogo Munoz y Alexander Aguilar</dd></div>
-              <div><dt>Reparto</dt><dd>Diego Jones · Alexander Aguilar · Diogo Munoz · Edir Martínez</dd></div>
-            </dl>
+              <dl class="credits-sheet">
+                <div>
+                  <dt>Duración</dt>
+                  <dd>[DURACIÓN — máx. 3 min]</dd>
+                </div>
+                <div>
+                  <dt>Dirección</dt>
+                  <dd>Diogo Muñoz y Alexander Aguilar</dd>
+                </div>
+                <div>
+                  <dt>Reparto</dt>
+                  <dd>
+                    Diego Jones · Alexander Aguilar · Diogo Muñoz · Edir
+                    Martínez
+                  </dd>
+                </div>
+              </dl>
 
-            <h4 class="cinema__label">Sinopsis</h4>
-            <p>Cuando el estrés académico nubla la vista, es fácil confundir el agotamiento de un compañero con desinterés. Descubre en menos de tres minutos cómo Titanes de Acero transforma un conflicto interno en una lección de empatía, liderazgo atento y trabajo en equipo real.</p>
+              <h4 class="cinema__label">Sinopsis</h4>
+              <p>
+                Cuando el estrés académico nubla la vista, es fácil confundir el
+                agotamiento de un compañero con desinterés. Descubre en menos de
+                tres minutos cómo Titanes de Acero transforma un conflicto
+                interno en una lección de empatía, liderazgo atento y trabajo en
+                equipo real.
+              </p>
 
-            <div class="lesson">
-              <p class="lesson__label">💡 Enseñanza principal</p>
-              <p class="lesson__text">La verdadera resiliencia de un equipo no se mide por exigir que todos rindan al cien por ciento todos los días, sino por tener la empatía de preguntar antes de juzgar y la solidaridad de sostener al compañero que está atravesando un mal momento.</p>
+              <div class="lesson">
+                <p class="lesson__label">💡 Enseñanza principal</p>
+                <p class="lesson__text">
+                  La verdadera resiliencia de un equipo no se mide por exigir
+                  que todos rindan al cien por ciento todos los días, sino por
+                  tener la empatía de preguntar antes de juzgar y la solidaridad
+                  de sostener al compañero que está atravesando un mal momento.
+                </p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- 🎥 CORTOMETRAJE (YOUTUBE)
+          <!-- 🎥 CORTOMETRAJE (YOUTUBE)
              PEGA AQUÍ EL ENLACE DE YOUTUBE en data-video-id
              (sirve el enlace completo o solo el ID).
              Ej.: data-video-id="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
              Mientras esté vacío se ve un recuadro de relleno; al poner el
              enlace se reemplaza por el reproductor del video. -->
-        <div class="video reveal" data-video-id="">
-          <div class="video__placeholder">
-            <span class="video__play" aria-hidden="true">▶</span>
-            <p>[ENLACE DEL CORTOMETRAJE]</p>
+          <div class="video reveal" data-video-id="">
+            <div class="video__placeholder">
+              <span class="video__play" aria-hidden="true">▶</span>
+              <p>[ENLACE DEL CORTOMETRAJE]</p>
+            </div>
           </div>
+
+          <p class="video__actions reveal">
+            <a
+              class="btn btn--ghost js-youtube-link"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              hidden
+              >Ver en YouTube ↗</a
+            >
+          </p>
         </div>
+        <div class="filmstrip filmstrip--bottom" aria-hidden="true"></div>
+      </section>
+      <!-- ===== FIN 06 · CORTOMETRAJE ===== -->
 
-        <p class="video__actions reveal">
-          <a class="btn btn--ghost js-youtube-link" href="#" target="_blank" rel="noopener" hidden>Ver en YouTube ↗</a>
-        </p>
-      </div>
-      <div class="filmstrip filmstrip--bottom" aria-hidden="true"></div>
-    </section>
-    <!-- ===== FIN 06 · CORTOMETRAJE ===== -->
-
-
-    <!-- ============================================================
+      <!-- ============================================================
          07 · DETRÁS DE CÁMARAS — ASÍ TRABAJAMOS
          Para agregar una foto, copia un bloque <figure class="gallery__item">
          y cambia la imagen, la etiqueta y la descripción.
          IMPORTANTE: solo fotografías reales (no imágenes generadas con IA).
          ============================================================ -->
-    <section id="detras" class="section" style="--accent: var(--teal); --accent-ink: var(--teal-ink);">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">07</span>
-          <p class="section__kicker">Galería del proceso</p>
-          <h2 class="section__title">Detrás de cámaras: <span class="marker">así trabajamos</span></h2>
-          <p class="section__lead">Haz clic en cualquier foto para ampliarla.</p>
-        </header>
+      <section
+        id="detras"
+        class="section"
+        style="--accent: var(--teal); --accent-ink: var(--teal-ink)"
+      >
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">07</span>
+            <p class="section__kicker">Galería del proceso</p>
+            <h2 class="section__title">
+              Detrás de cámaras: <span class="marker">así trabajamos</span>
+            </h2>
+            <p class="section__lead">
+              Haz clic en cualquier foto para ampliarla.
+            </p>
+          </header>
 
-        <div class="gallery">
-          <!-- FOTO 1 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 1">
-              <span class="media media--tall" data-label="Foto 1"><img src="img/galeria/foto1.jpg" alt="[DESCRIPCIÓN DE LA FOTO 1]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Reunión</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 1]</figcaption>
-          </figure>
-          <!-- FOTO 2 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 2">
-              <span class="media media--wide" data-label="Foto 2"><img src="img/galeria/foto2.jpg" alt="[DESCRIPCIÓN DE LA FOTO 2]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Planificación</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 2]</figcaption>
-          </figure>
-          <!-- FOTO 3 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 3">
-              <span class="media media--square" data-label="Foto 3"><img src="img/galeria/foto3.jpg" alt="[DESCRIPCIÓN DE LA FOTO 3]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Grabación</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 3]</figcaption>
-          </figure>
-          <!-- FOTO 4 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 4">
-              <span class="media media--wide" data-label="Foto 4"><img src="img/galeria/foto4.jpg" alt="Captura del grupo de WhatsApp del equipo Titanes de Acero" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Coordinación por WhatsApp y Meet</span>Nuestro grupo de WhatsApp, donde coordinamos avances, acuerdos y fechas de entrega.</figcaption>
-          </figure>
-          <!-- FOTO 5 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 5">
-              <span class="media media--tall" data-label="Foto 5"><img src="img/galeria/foto5.jpg" alt="[DESCRIPCIÓN DE LA FOTO 5]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Acuerdos</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 5]</figcaption>
-          </figure>
-          <!-- FOTO 6 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 6">
-              <span class="media media--square" data-label="Foto 6"><img src="img/galeria/foto6.jpg" alt="[DESCRIPCIÓN DE LA FOTO 6]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Dificultad y solución</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 6]</figcaption>
-          </figure>
-          <!-- FOTO 7 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 7">
-              <span class="media media--wide" data-label="Foto 7"><img src="img/galeria/foto7.jpg" alt="[DESCRIPCIÓN DE LA FOTO 7]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Grabación</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 7]</figcaption>
-          </figure>
-          <!-- FOTO 8 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 8">
-              <span class="media media--square" data-label="Foto 8"><img src="img/galeria/foto8.jpg" alt="[DESCRIPCIÓN DE LA FOTO 8]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Planificación</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 8]</figcaption>
-          </figure>
-          <!-- FOTO 9 -->
-          <figure class="gallery__item reveal">
-            <button class="gallery__open" type="button" aria-label="Ampliar foto 9">
-              <span class="media media--tall" data-label="Foto 9"><img src="img/galeria/foto9.jpg" alt="[DESCRIPCIÓN DE LA FOTO 9]" loading="lazy"></span>
-            </button>
-            <figcaption><span class="tag">Reunión</span>[DESCRIPCIÓN BREVE DE LA ACTIVIDAD 9]</figcaption>
-          </figure>
+          <div class="gallery">
+            <!-- FOTO 1 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 1"
+              >
+                <span class="media media--tall" data-label="Foto 1"
+                  ><img
+                    src="img/galeria/foto1.jpg"
+                    alt="Creacion del Grupo de Whatsapp del
+                equipo Titanes de Acero, donde coordinamos avances, acuerdos y
+                fechas de entrega."
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Grupo</span>Creacion del Grupo de Whatsapp del
+                equipo Titanes de Acero, donde coordinamos avances, acuerdos y
+                fechas de entrega.
+              </figcaption>
+            </figure>
+            <!-- FOTO 2 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 2"
+              >
+                <span class="media media--wide" data-label="Foto 2"
+                  ><img
+                    src="img/galeria/foto2.jpg"
+                    alt="Reunion por medio de Google Meets."
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Planificación</span>Reunion por medio de
+                Google Meets.
+              </figcaption>
+            </figure>
+            <!-- FOTO 3 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 3"
+              >
+                <span class="media media--square" data-label="Foto 3"
+                  ><img
+                    src="img/galeria/foto3.jpg"
+                    alt="[DESCRIPCIÓN DE LA FOTO 3]"
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Grabación</span>Bloopers de la grabacion.
+              </figcaption>
+            </figure>
+            <!-- FOTO 4 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 4"
+              >
+                <span class="media media--wide" data-label="Foto 4"
+                  ><img
+                    src="img/galeria/foto4.jpg"
+                    alt="Imagenes del equipo Titanes de Acero"
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Imagenes del equipo Titanes de Acero</span
+                >Imagenes del equipo Titanes de Acero
+              </figcaption>
+            </figure>
+            <!-- FOTO 5 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 5"
+              >
+                <span class="media media--tall" data-label="Foto 5"
+                  ><img
+                    src="img/galeria/foto5.jpg"
+                    alt="Ejemplo de Resiliencia en el equipo Titanes de Acero"
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Bloopers</span>Ejemplo de Resiliencia en el
+                equipo Titanes de Acero
+              </figcaption>
+            </figure>
+            <!-- FOTO 6 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 6"
+              >
+                <span class="media media--square" data-label="Foto 6"
+                  ><img
+                    src="img/galeria/foto6.jpg"
+                    alt="Dificultad y solución en el equipo Titanes de Acero"
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Bloopers</span>Dificultad y ejemplo de
+                resiliencia en el equipo Titanes de Acero.
+              </figcaption>
+            </figure>
+            <!-- FOTO 7 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 7"
+              >
+                <span class="media media--wide" data-label="Foto 7"
+                  ><img
+                    src="img/galeria/foto7.jpg"
+                    alt="[DESCRIPCIÓN DE LA FOTO 7]"
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Grabación</span>[DESCRIPCIÓN BREVE DE LA
+                ACTIVIDAD 7]
+              </figcaption>
+            </figure>
+            <!-- FOTO 8 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 8"
+              >
+                <span class="media media--square" data-label="Foto 8"
+                  ><img
+                    src="img/galeria/foto8.jpg"
+                    alt="Imagen de un companero del equipo Titanes de Acero en la reunion para el video."
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Planificación</span>Imagen de un companero del
+                equipo Titanes de Acero en la reunion para el video.
+              </figcaption>
+            </figure>
+            <!-- FOTO 9 -->
+            <figure class="gallery__item reveal">
+              <button
+                class="gallery__open"
+                type="button"
+                aria-label="Ampliar foto 9"
+              >
+                <span class="media media--tall" data-label="Foto 9"
+                  ><img
+                    src="img/galeria/foto9.jpg"
+                    alt="Imagen de un comportamiento de companerismo al culminar el video."
+                    loading="lazy"
+                /></span>
+              </button>
+              <figcaption>
+                <span class="tag">Reunión</span>Imagen de un comportamiento de
+                companerismo al culminar el video.
+              </figcaption>
+            </figure>
+          </div>
+
+          <p class="note reveal">
+            📷 Todas las fotografías son evidencias reales del proceso.
+          </p>
+
+          <!-- Dificultades y soluciones -->
+          <h3 class="subhead reveal">Dificultades y soluciones</h3>
+          <div class="problems">
+            <article class="problem reveal">
+              <p class="problem__label problem__label--bad">Problema</p>
+              <p>
+                <b>Organización y falta de tiempo.</b> Entre empleos y horarios
+                distintos de clases, coincidir en persona era casi imposible.
+              </p>
+              <span class="problem__arrow" aria-hidden="true">↓</span>
+              <p class="problem__label problem__label--good">Solución</p>
+              <p>
+                Mudamos nuestras reuniones a medios virtuales para avanzar sin
+                perder tiempo en traslados.
+              </p>
+            </article>
+            <article class="problem reveal">
+              <p class="problem__label problem__label--bad">Problema</p>
+              <p>
+                <b>Comunicación intermitente.</b> Al principio algunos
+                participaban poco en los chats o llamadas.
+              </p>
+              <span class="problem__arrow" aria-hidden="true">↓</span>
+              <p class="problem__label problem__label--good">Solución</p>
+              <p>
+                Hicimos reuniones breves pero muy enfocadas, aprovechando al
+                máximo cada interacción para dejar tareas claras.
+              </p>
+            </article>
+            <article class="problem reveal">
+              <p class="problem__label problem__label--bad">Problema</p>
+              <p>
+                <b>Estrés por cierre de semestre.</b> Al ser una nota clave en
+                plena temporada de exámenes finales, la presión subió rápido.
+              </p>
+              <span class="problem__arrow" aria-hidden="true">↓</span>
+              <p class="problem__label problem__label--good">Solución</p>
+              <p>
+                Nos respaldamos como equipo y repartimos la carga para que nadie
+                colapsara solo.
+              </p>
+            </article>
+          </div>
         </div>
+      </section>
+      <!-- ===== FIN 07 · DETRÁS DE CÁMARAS ===== -->
 
-        <p class="note reveal">📷 Todas las fotografías son evidencias reales del proceso.</p>
-
-        <!-- Dificultades y soluciones -->
-        <h3 class="subhead reveal">Dificultades y soluciones</h3>
-        <div class="problems">
-          <article class="problem reveal">
-            <p class="problem__label problem__label--bad">Problema</p>
-            <p><b>Organización y falta de tiempo.</b> Entre empleos y horarios distintos de clases, coincidir en persona era casi imposible.</p>
-            <span class="problem__arrow" aria-hidden="true">↓</span>
-            <p class="problem__label problem__label--good">Solución</p>
-            <p>Mudamos nuestras reuniones a medios virtuales para avanzar sin perder tiempo en traslados.</p>
-          </article>
-          <article class="problem reveal">
-            <p class="problem__label problem__label--bad">Problema</p>
-            <p><b>Comunicación intermitente.</b> Al principio algunos participaban poco en los chats o llamadas.</p>
-            <span class="problem__arrow" aria-hidden="true">↓</span>
-            <p class="problem__label problem__label--good">Solución</p>
-            <p>Hicimos reuniones breves pero muy enfocadas, aprovechando al máximo cada interacción para dejar tareas claras.</p>
-          </article>
-          <article class="problem reveal">
-            <p class="problem__label problem__label--bad">Problema</p>
-            <p><b>Estrés por cierre de semestre.</b> Al ser una nota clave en plena temporada de exámenes finales, la presión subió rápido.</p>
-            <span class="problem__arrow" aria-hidden="true">↓</span>
-            <p class="problem__label problem__label--good">Solución</p>
-            <p>Nos respaldamos como equipo y repartimos la carga para que nadie colapsara solo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <!-- ===== FIN 07 · DETRÁS DE CÁMARAS ===== -->
-
-
-    <!-- ============================================================
+      <!-- ============================================================
          08 · LOS SIETE HÁBITOS EN ACCIÓN
          Línea de tiempo: cada hábito es una tarjeta que se voltea.
          En el reverso van ejemplos CONCRETOS, no definiciones.
          ============================================================ -->
-    <section id="habitos" class="section section--tint" style="--accent: var(--coral); --accent-ink: var(--coral-ink);">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">08</span>
-          <p class="section__kicker">Stephen Covey en la vida real</p>
-          <h2 class="section__title">Los siete hábitos <span class="marker">en acción</span></h2>
-          <p class="section__lead">Un camino del hábito 1 al 7. Toca cada hábito para ver cómo lo vivimos.</p>
-        </header>
+      <section
+        id="habitos"
+        class="section section--tint"
+        style="--accent: var(--coral); --accent-ink: var(--coral-ink)"
+      >
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">08</span>
+            <p class="section__kicker">Stephen Covey en la vida real</p>
+            <h2 class="section__title">
+              Los siete hábitos <span class="marker">en acción</span>
+            </h2>
+            <p class="section__lead">
+              Un camino del hábito 1 al 7. Toca cada hábito para ver cómo lo
+              vivimos.
+            </p>
+          </header>
 
-        <ol class="path">
+          <ol class="path">
+            <!-- ETAPA 1: VICTORIA PRIVADA -->
+            <li
+              class="path__stage reveal"
+              style="--stage: var(--teal); --stage-ink: var(--teal-ink)"
+            >
+              <span>Etapa 1</span> Victoria privada
+            </li>
 
-          <!-- ETAPA 1: VICTORIA PRIVADA -->
-          <li class="path__stage reveal" style="--stage: var(--teal); --stage-ink: var(--teal-ink);">
-            <span>Etapa 1</span> Victoria privada
-          </li>
-
-          <!-- HÁBITO 1 -->
-          <li class="path__item path__item--left" style="--stage: var(--teal); --stage-ink: var(--teal-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 1: Ser proactivo. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">1</span>
-                  <span class="habit__icon" aria-hidden="true">🚀</span>
-                  <h3 class="habit__name">Ser proactivo</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>Desde el primer día, nuestro líder propuso crear el grupo y repartir los roles sin esperar a que el profesor lo exigiera; desde entonces, si falta una sección o un ajuste, tomamos la iniciativa y proponemos soluciones.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>Adelantar la tarea de la semana en vez de dejarla para la noche anterior y, si salimos mal en un parcial o surge un problema en el trabajo, buscar cómo recuperarnos en lugar de culpar a otros.</p>
+            <!-- HÁBITO 1 -->
+            <li
+              class="path__item path__item--left"
+              style="--stage: var(--teal); --stage-ink: var(--teal-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 1: Ser proactivo. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">1</span>
+                    <span class="habit__icon" aria-hidden="true">🚀</span>
+                    <h3 class="habit__name">Ser proactivo</h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      Desde el primer día, nuestro líder propuso crear el grupo
+                      y repartir los roles sin esperar a que el profesor lo
+                      exigiera; desde entonces, si falta una sección o un
+                      ajuste, tomamos la iniciativa y proponemos soluciones.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      Adelantar la tarea de la semana en vez de dejarla para la
+                      noche anterior y, si salimos mal en un parcial o surge un
+                      problema en el trabajo, buscar cómo recuperarnos en lugar
+                      de culpar a otros.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </li>
+            </li>
 
-          <!-- HÁBITO 2 -->
-          <li class="path__item path__item--right" style="--stage: var(--teal); --stage-ink: var(--teal-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 2: Comenzar con un fin en mente. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">2</span>
-                  <span class="habit__icon" aria-hidden="true">🎯</span>
-                  <h3 class="habit__name">Comenzar con un fin en mente</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>Antes de escribir una sola línea definimos el resultado: una revista web interactiva con cortometraje y un mensaje de resiliencia. Desde ahí repartimos las tareas hacia atrás, hasta la fecha de entrega.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>Decidir qué nota queremos sacar antes de un parcial, o visualizar nuestra graduación al inicio del semestre, y planear el estudio y la energía según esa meta.</p>
+            <!-- HÁBITO 2 -->
+            <li
+              class="path__item path__item--right"
+              style="--stage: var(--teal); --stage-ink: var(--teal-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 2: Comenzar con un fin en mente. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">2</span>
+                    <span class="habit__icon" aria-hidden="true">🎯</span>
+                    <h3 class="habit__name">Comenzar con un fin en mente</h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      Antes de escribir una sola línea definimos el resultado:
+                      una revista web interactiva con cortometraje y un mensaje
+                      de resiliencia. Desde ahí repartimos las tareas hacia
+                      atrás, hasta la fecha de entrega.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      Decidir qué nota queremos sacar antes de un parcial, o
+                      visualizar nuestra graduación al inicio del semestre, y
+                      planear el estudio y la energía según esa meta.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </li>
+            </li>
 
-          <!-- HÁBITO 3 -->
-          <li class="path__item path__item--left" style="--stage: var(--teal); --stage-ink: var(--teal-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 3: Poner primero lo primero. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">3</span>
-                  <span class="habit__icon" aria-hidden="true">📋</span>
-                  <h3 class="habit__name">Poner primero lo primero</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>Con parciales y trabajo encima, priorizamos grabar el cortometraje, redactar el artículo y armar la estructura de la revista antes de perder horas en tipografías o detalles de diseño.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>Estudiar para el examen de mañana y cumplir con las entregas importantes antes de revisar el celular, salir con amigos o ver series.</p>
+            <!-- HÁBITO 3 -->
+            <li
+              class="path__item path__item--left"
+              style="--stage: var(--teal); --stage-ink: var(--teal-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 3: Poner primero lo primero. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">3</span>
+                    <span class="habit__icon" aria-hidden="true">📋</span>
+                    <h3 class="habit__name">Poner primero lo primero</h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      Con parciales y trabajo encima, priorizamos grabar el
+                      cortometraje, redactar el artículo y armar la estructura
+                      de la revista antes de perder horas en tipografías o
+                      detalles de diseño.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      Estudiar para el examen de mañana y cumplir con las
+                      entregas importantes antes de revisar el celular, salir
+                      con amigos o ver series.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </li>
+            </li>
 
-          <!-- ETAPA 2: VICTORIA PÚBLICA -->
-          <li class="path__stage reveal" style="--stage: var(--violet); --stage-ink: var(--violet-ink);">
-            <span>Etapa 2</span> Victoria pública
-          </li>
+            <!-- ETAPA 2: VICTORIA PÚBLICA -->
+            <li
+              class="path__stage reveal"
+              style="--stage: var(--violet); --stage-ink: var(--violet-ink)"
+            >
+              <span>Etapa 2</span> Victoria pública
+            </li>
 
-          <!-- HÁBITO 4 -->
-          <li class="path__item path__item--right" style="--stage: var(--violet); --stage-ink: var(--violet-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 4: Pensar ganar-ganar. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">4</span>
-                  <span class="habit__icon" aria-hidden="true">🤝</span>
-                  <h3 class="habit__name">Pensar ganar-ganar</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>Repartimos las secciones según lo que cada uno hace mejor (redacción, diseño o actuación), para que todos aportaran, aprendieran y salieran con el mismo éxito, sin que nadie cargara con todo.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>Ponerse de acuerdo en casa o en el trabajo para dividir tareas y horarios, de modo que los estudios y las obligaciones salgan beneficiados y nadie quede agotado.</p>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <!-- HÁBITO 5 -->
-          <li class="path__item path__item--left" style="--stage: var(--violet); --stage-ink: var(--violet-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 5: Buscar primero entender y luego ser entendido. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">5</span>
-                  <span class="habit__icon" aria-hidden="true">👂</span>
-                  <h3 class="habit__name">Buscar primero entender y luego ser entendido</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>Cuando un compañero no podía asistir o se veía apagado en las reuniones, primero preguntamos qué le estaba pasando y después ajustamos horarios, en lugar de reclamarle.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>Escuchar completa la versión de la otra persona, sea un amigo, la pareja o un jefe, sin interrumpir ni preparar nuestra defensa mientras habla.</p>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <!-- HÁBITO 6 -->
-          <li class="path__item path__item--right" style="--stage: var(--violet); --stage-ink: var(--violet-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 6: Sinergizar. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">6</span>
-                  <span class="habit__icon" aria-hidden="true">🧩</span>
-                  <h3 class="habit__name">Sinergizar</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>La idea final de la revista salió de mezclar las propuestas de los cuatro: la creatividad visual de uno, la redacción de otro y la organización del líder dieron un resultado mejor que cualquier idea por separado.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>En un grupo de estudio, cada quien explica el tema que mejor domina y todos terminan entendiendo más que si hubieran estudiado solos.</p>
+            <!-- HÁBITO 4 -->
+            <li
+              class="path__item path__item--right"
+              style="--stage: var(--violet); --stage-ink: var(--violet-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 4: Pensar ganar-ganar. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">4</span>
+                    <span class="habit__icon" aria-hidden="true">🤝</span>
+                    <h3 class="habit__name">Pensar ganar-ganar</h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      Repartimos las secciones según lo que cada uno hace mejor
+                      (redacción, diseño o actuación), para que todos aportaran,
+                      aprendieran y salieran con el mismo éxito, sin que nadie
+                      cargara con todo.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      Ponerse de acuerdo en casa o en el trabajo para dividir
+                      tareas y horarios, de modo que los estudios y las
+                      obligaciones salgan beneficiados y nadie quede agotado.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </li>
+            </li>
 
-          <!-- ETAPA 3: RENOVACIÓN -->
-          <li class="path__stage reveal" style="--stage: var(--yellow); --stage-ink: var(--yellow-ink);">
-            <span>Etapa 3</span> Renovación
-          </li>
-
-          <!-- HÁBITO 7 -->
-          <li class="path__item path__item--left" style="--stage: var(--yellow); --stage-ink: var(--yellow-ink);">
-            <div class="flip flip--habit reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Hábito 7: Afilar la sierra. Ver ejemplo">
-              <div class="flip__inner">
-                <div class="flip__face flip__front">
-                  <span class="habit__n">7</span>
-                  <span class="habit__icon" aria-hidden="true">🪚</span>
-                  <h3 class="habit__name">Afilar la sierra</h3>
-                  <span class="flip__hint" aria-hidden="true">↻ Ver ejemplo</span>
-                </div>
-                <div class="flip__face flip__back">
-                  <p class="author__label">En el equipo</p>
-                  <p>Sacamos tiempo para aprender las herramientas que no todos dominaban, como HTML y la edición de video, e hicimos pausas en plena semana de finales para descansar y revisar cómo mejorar nuestra comunicación antes de la entrega.</p>
-                  <p class="author__label">En la vida real</p>
-                  <p>Dormir bien, hacer ejercicio, hacer pausas al estudiar, desconectarnos un rato del celular y seguir aprendiendo cosas nuevas para no quemarnos ni estancarnos.</p>
+            <!-- HÁBITO 5 -->
+            <li
+              class="path__item path__item--left"
+              style="--stage: var(--violet); --stage-ink: var(--violet-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 5: Buscar primero entender y luego ser entendido. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">5</span>
+                    <span class="habit__icon" aria-hidden="true">👂</span>
+                    <h3 class="habit__name">
+                      Buscar primero entender y luego ser entendido
+                    </h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      Cuando un compañero no podía asistir o se veía apagado en
+                      las reuniones, primero preguntamos qué le estaba pasando y
+                      después ajustamos horarios, en lugar de reclamarle.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      Escuchar completa la versión de la otra persona, sea un
+                      amigo, la pareja o un jefe, sin interrumpir ni preparar
+                      nuestra defensa mientras habla.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-    <!-- ===== FIN 08 · LOS SIETE HÁBITOS ===== -->
+            </li>
 
+            <!-- HÁBITO 6 -->
+            <li
+              class="path__item path__item--right"
+              style="--stage: var(--violet); --stage-ink: var(--violet-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 6: Sinergizar. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">6</span>
+                    <span class="habit__icon" aria-hidden="true">🧩</span>
+                    <h3 class="habit__name">Sinergizar</h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      La idea final de la revista salió de mezclar las
+                      propuestas de los cuatro: la creatividad visual de uno, la
+                      redacción de otro y la organización del líder dieron un
+                      resultado mejor que cualquier idea por separado.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      En un grupo de estudio, cada quien explica el tema que
+                      mejor domina y todos terminan entendiendo más que si
+                      hubieran estudiado solos.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </li>
 
-    <!-- ============================================================
+            <!-- ETAPA 3: RENOVACIÓN -->
+            <li
+              class="path__stage reveal"
+              style="--stage: var(--yellow); --stage-ink: var(--yellow-ink)"
+            >
+              <span>Etapa 3</span> Renovación
+            </li>
+
+            <!-- HÁBITO 7 -->
+            <li
+              class="path__item path__item--left"
+              style="--stage: var(--yellow); --stage-ink: var(--yellow-ink)"
+            >
+              <div
+                class="flip flip--habit reveal"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Hábito 7: Afilar la sierra. Ver ejemplo"
+              >
+                <div class="flip__inner">
+                  <div class="flip__face flip__front">
+                    <span class="habit__n">7</span>
+                    <span class="habit__icon" aria-hidden="true">🪚</span>
+                    <h3 class="habit__name">Afilar la sierra</h3>
+                    <span class="flip__hint" aria-hidden="true"
+                      >↻ Ver ejemplo</span
+                    >
+                  </div>
+                  <div class="flip__face flip__back">
+                    <p class="author__label">En el equipo</p>
+                    <p>
+                      Sacamos tiempo para aprender las herramientas que no todos
+                      dominaban, como HTML y la edición de video, e hicimos
+                      pausas en plena semana de finales para descansar y revisar
+                      cómo mejorar nuestra comunicación antes de la entrega.
+                    </p>
+                    <p class="author__label">En la vida real</p>
+                    <p>
+                      Dormir bien, hacer ejercicio, hacer pausas al estudiar,
+                      desconectarnos un rato del celular y seguir aprendiendo
+                      cosas nuevas para no quemarnos ni estancarnos.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <!-- ===== FIN 08 · LOS SIETE HÁBITOS ===== -->
+
+      <!-- ============================================================
          09 · VOCES DEL EQUIPO — ENTREVISTAS CRUZADAS
          ============================================================ -->
-    <section id="voces" class="section" style="--accent: var(--violet); --accent-ink: var(--violet-ink);">
-      <div class="container container--narrow">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">09</span>
-          <p class="section__kicker">Lo que aprendimos unos de otros</p>
-          <h2 class="section__title">Voces del <span class="marker">equipo</span></h2>
-          <p class="section__lead">Entrevistas cruzadas: cada integrante entrevistó a un compañero.</p>
-        </header>
+      <section
+        id="voces"
+        class="section"
+        style="--accent: var(--violet); --accent-ink: var(--violet-ink)"
+      >
+        <div class="container container--narrow">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">09</span>
+            <p class="section__kicker">Lo que aprendimos unos de otros</p>
+            <h2 class="section__title">
+              Voces del <span class="marker">equipo</span>
+            </h2>
+            <p class="section__lead">
+              Entrevistas cruzadas: cada integrante entrevistó a un compañero.
+            </p>
+          </header>
 
-        <div class="accordion">
-
-          <!-- INTEGRANTE 1 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="voz-1" id="voz-1-btn">
-                <span class="acc__avatar" aria-hidden="true">🎙️</span>
-                <span>Diego Jones entrevista a Alexander Aguilar</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="voz-1" role="region" aria-labelledby="voz-1-btn">
-              <div class="acc__content">
-                <dl class="qa">
-                  <dt>P: ¿Qué fortaleza descubriste en ti trabajando en este equipo?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Qué diferencia personal tuvimos que aprender a manejar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Recuerdas una decisión que tuvimos que negociar o cambiar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                </dl>
+          <div class="accordion">
+            <!-- INTEGRANTE 1 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="voz-1"
+                  id="voz-1-btn"
+                >
+                  <span class="acc__avatar" aria-hidden="true">🎙️</span>
+                  <span>Diego Jones entrevista a Alexander Aguilar</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="voz-1"
+                role="region"
+                aria-labelledby="voz-1-btn"
+              >
+                <div class="acc__content">
+                  <dl class="qa">
+                    <dt>
+                      P: ¿Qué fortaleza descubriste en ti trabajando en este
+                      equipo?
+                    </dt>
+                    <dd>
+                      R: No siento que haya descubierto algo nuevo, pero sí noté
+                      una fortaleza: saber escuchar a mis compañeros y
+                      comprender sus ideas, cómo funcionan y por qué son una
+                      buena opción para agregarlas.
+                    </dd>
+                    <dt>
+                      P: ¿Qué diferencia personal tuvimos que aprender a
+                      manejar?
+                    </dt>
+                    <dd>
+                      R: No tuvimos diferencias importantes. Creo que todos
+                      estábamos enfocados en hacer un buen trabajo y teníamos
+                      casi lo mismo en mente.
+                    </dd>
+                    <dt>
+                      P: ¿Recuerdas una decisión que tuvimos que negociar o
+                      cambiar?
+                    </dt>
+                    <dd>
+                      R: Al organizarnos para el video, tuvimos que buscar la
+                      forma más efectiva de realizarlo y encontrar el momento y
+                      el lugar en el que todos pudiéramos grabar.
+                    </dd>
+                  </dl>
+                </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 1 -->
+            <!-- FIN INTEGRANTE 1 -->
 
-          <!-- INTEGRANTE 2 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="voz-2" id="voz-2-btn">
-                <span class="acc__avatar" aria-hidden="true">🎙️</span>
-                <span>Alexander Aguilar entrevista a Diogo Munoz</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="voz-2" role="region" aria-labelledby="voz-2-btn">
-              <div class="acc__content">
-                <dl class="qa">
-                  <dt>P: ¿Qué fortaleza descubriste en ti trabajando en este equipo?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Qué diferencia personal tuvimos que aprender a manejar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Recuerdas una decisión que tuvimos que negociar o cambiar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                </dl>
+            <!-- INTEGRANTE 2 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="voz-2"
+                  id="voz-2-btn"
+                >
+                  <span class="acc__avatar" aria-hidden="true">🎙️</span>
+                  <span>Alexander Aguilar entrevista a Diogo Muñoz</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="voz-2"
+                role="region"
+                aria-labelledby="voz-2-btn"
+              >
+                <div class="acc__content">
+                  <dl class="qa">
+                    <dt>
+                      P: ¿Qué fortaleza descubriste en ti trabajando en este
+                      equipo?
+                    </dt>
+                    <dd>
+                      R: La paciencia. Aprendí que no todos tenemos el mismo
+                      ritmo, las mismas ideas ni la misma manera de trabajar, y
+                      que saber manejar esas diferencias es importante para
+                      alcanzar un objetivo común.
+                    </dd>
+                    <dt>
+                      P: ¿Qué diferencia personal tuvimos que aprender a
+                      manejar?
+                    </dt>
+                    <dd>
+                      R: Nuestras distintas formas de pensar y de trabajar.
+                      Tuvimos que aprender a escuchar las opiniones de los
+                      demás, respetar los tiempos de cada uno y comprender que
+                      no siempre vamos a estar de acuerdo.
+                    </dd>
+                    <dt>
+                      P: ¿Recuerdas una decisión que tuvimos que negociar o
+                      cambiar?
+                    </dt>
+                    <dd>
+                      R: Más que una decisión puntual, aprendimos a escuchar las
+                      propuestas de los demás y a ajustar nuestras ideas
+                      iniciales para encontrar una solución que funcionara para
+                      el equipo, en lugar de insistir solo en lo que cada uno
+                      quería hacer.
+                    </dd>
+                  </dl>
+                </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 2 -->
+            <!-- FIN INTEGRANTE 2 -->
 
-          <!-- INTEGRANTE 3 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="voz-3" id="voz-3-btn">
-                <span class="acc__avatar" aria-hidden="true">🎙️</span>
-                <span>Diogo Munoz entrevista a Edir Martínez</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="voz-3" role="region" aria-labelledby="voz-3-btn">
-              <div class="acc__content">
-                <dl class="qa">
-                  <dt>P: ¿Qué fortaleza descubriste en ti trabajando en este equipo?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Qué diferencia personal tuvimos que aprender a manejar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Recuerdas una decisión que tuvimos que negociar o cambiar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                </dl>
+            <!-- INTEGRANTE 3 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="voz-3"
+                  id="voz-3-btn"
+                >
+                  <span class="acc__avatar" aria-hidden="true">🎙️</span>
+                  <span>Diogo Muñoz entrevista a Edir Martínez</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="voz-3"
+                role="region"
+                aria-labelledby="voz-3-btn"
+              >
+                <div class="acc__content">
+                  <dl class="qa">
+                    <dt>
+                      P: ¿Qué fortaleza descubriste en ti trabajando en este
+                      equipo?
+                    </dt>
+                    <dd>
+                      R: Descubrí que soy capaz de poner un equipo en marcha, a
+                      pesar de que siempre cuestiono mi manera de hablar.
+                    </dd>
+                    <dt>
+                      P: ¿Qué diferencia personal tuvimos que aprender a
+                      manejar?
+                    </dt>
+                    <dd>
+                      R: No diría que fue una diferencia personal, pero al tomar
+                      decisiones me costaba comprender las opciones de los demás
+                      junto a las mías. Cuando logré integrar muchas de sus
+                      ideas con las mías, y viceversa, todo se volvió más fácil.
+                    </dd>
+                    <dt>
+                      P: ¿Recuerdas una decisión que tuvimos que negociar o
+                      cambiar?
+                    </dt>
+                    <dd>
+                      R: La forma de presentar las tarjetas de los autores. Al
+                      principio yo tenía una idea mucho más complicada, que era
+                      llevar todo a un Canvas, pero Diogo propuso una opción
+                      mucho más fácil de aplicar y el resultado final fue
+                      bastante satisfactorio.
+                    </dd>
+                  </dl>
+                </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 3 -->
+            <!-- FIN INTEGRANTE 3 -->
 
-          <!-- INTEGRANTE 4 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="voz-4" id="voz-4-btn">
-                <span class="acc__avatar" aria-hidden="true">🎙️</span>
-                <span>Edir Martínez entrevista a Diego Jones</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="voz-4" role="region" aria-labelledby="voz-4-btn">
-              <div class="acc__content">
-                <dl class="qa">
-                  <dt>P: ¿Qué fortaleza descubriste en ti trabajando en este equipo?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Qué diferencia personal tuvimos que aprender a manejar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                  <dt>P: ¿Recuerdas una decisión que tuvimos que negociar o cambiar?</dt>
-                  <dd>R: [RESPUESTA]</dd>
-                </dl>
+            <!-- INTEGRANTE 4 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="voz-4"
+                  id="voz-4-btn"
+                >
+                  <span class="acc__avatar" aria-hidden="true">🎙️</span>
+                  <span>Edir Martínez entrevista a Diego Jones</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="voz-4"
+                role="region"
+                aria-labelledby="voz-4-btn"
+              >
+                <div class="acc__content">
+                  <dl class="qa">
+                    <dt>
+                      P: ¿Qué fortaleza descubriste en ti trabajando en este
+                      equipo?
+                    </dt>
+                    <dd>
+                      R: Descubrí que puedo llevar un equipo: organizar las
+                      tareas, mantener la meta a la vista y asegurarme de que
+                      las cosas salgan bien hechas. También aprendí a mantenerme
+                      firme y a decidir cuando el equipo lo necesitaba.
+                    </dd>
+                    <dt>
+                      P: ¿Qué diferencia personal tuvimos que aprender a
+                      manejar?
+                    </dt>
+                    <dd>
+                      R: Los horarios de cada uno. Entre trabajo, clases y
+                      parciales no siempre podíamos coincidir; cuando un
+                      compañero no podía asistir a una reunión, primero
+                      preguntábamos qué le pasaba y después ajustábamos los
+                      horarios, en lugar de reclamar.
+                    </dd>
+                    <dt>
+                      P: ¿Recuerdas una decisión que tuvimos que negociar o
+                      cambiar?
+                    </dt>
+                    <dd>
+                      R: La plataforma de la revista. Comparamos opciones según
+                      el tiempo, el costo y la dificultad, y decidimos hacerla
+                      en HTML y publicarla con GitHub en lugar de usar
+                      herramientas pagadas.
+                    </dd>
+                  </dl>
+                </div>
               </div>
             </div>
+            <!-- FIN INTEGRANTE 4 -->
           </div>
-          <!-- FIN INTEGRANTE 4 -->
 
+          <!-- Lo que aprendimos unos de otros -->
+          <h3 class="subhead reveal">Lo que aprendimos unos de otros</h3>
+          <div class="chat reveal">
+            <p class="bubble">
+              <b>Diego Jones:</b> De mis compañeros aprendí que liderar no es
+              mandar, es sumar: cuando cada quien pone lo suyo, el equipo
+              funciona como uno solo.
+            </p>
+            <p class="bubble bubble--right">
+              <b>Alexander Aguilar:</b> De Diego aprendí que una persona
+              centrada busca resolver los problemas y encontrar la forma de que
+              todos estemos de acuerdo.
+            </p>
+            <p class="bubble">
+              <b>Diogo Muñoz:</b> Aprendí que cada persona ve las cosas de una
+              manera diferente y que, cuando estamos dispuestos a escuchar,
+              descubrimos ideas y soluciones que por nuestra cuenta quizá nunca
+              habríamos considerado.
+            </p>
+            <p class="bubble bubble--right">
+              <b>Edir Martínez:</b> Divertirse en el proceso es la parte más
+              importante.
+            </p>
+          </div>
         </div>
+      </section>
+      <!-- ===== FIN 09 · VOCES DEL EQUIPO ===== -->
 
-        <!-- Lo que aprendimos unos de otros -->
-        <h3 class="subhead reveal">Lo que aprendimos unos de otros</h3>
-        <div class="chat reveal">
-          <p class="bubble"><b>Diego Jones:</b> [LO QUE APRENDÍ DE UN COMPAÑERO]</p>
-          <p class="bubble bubble--right"><b>Alexander Aguilar:</b> [LO QUE APRENDÍ DE UN COMPAÑERO]</p>
-          <p class="bubble"><b>Diogo Munoz:</b> [LO QUE APRENDÍ DE UN COMPAÑERO]</p>
-          <p class="bubble bubble--right"><b>Edir Martínez:</b> [LO QUE APRENDÍ DE UN COMPAÑERO]</p>
-        </div>
-      </div>
-    </section>
-    <!-- ===== FIN 09 · VOCES DEL EQUIPO ===== -->
-
-
-    <!-- ============================================================
+      <!-- ============================================================
          10 · MI ANTES Y MI DESPUÉS — REFLEXIÓN PERSONAL
          Extensión sugerida: 100 a 150 palabras por integrante.
          Cada reflexión debe ser auténtica y diferente de las demás.
          ============================================================ -->
-    <section id="reflexiones" class="section section--tint" style="--accent: var(--teal); --accent-ink: var(--teal-ink);">
-      <div class="container container--narrow">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">10</span>
-          <p class="section__kicker">Reflexión personal</p>
-          <h2 class="section__title">Mi antes y mi <span class="marker">después</span></h2>
-        </header>
+      <section
+        id="reflexiones"
+        class="section section--tint"
+        style="--accent: var(--teal); --accent-ink: var(--teal-ink)"
+      >
+        <div class="container container--narrow">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">10</span>
+            <p class="section__kicker">Reflexión personal</p>
+            <h2 class="section__title">
+              Mi antes y mi <span class="marker">después</span>
+            </h2>
+          </header>
 
-        <div class="accordion">
-
-          <!-- INTEGRANTE 1 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="ref-1" id="ref-1-btn">
-                <span class="media media--avatar" data-label=""><img src="img/autores/integrante1.jpg" alt="" loading="lazy"></span>
-                <span>Diego Jones</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="ref-1" role="region" aria-labelledby="ref-1-btn">
-              <div class="acc__content">
-                <div class="before-after">
-                  <div class="ba ba--before">
-                    <p class="ba__label">Antes</p>
-                    <p><b>¿Cómo entendía el liderazgo antes del curso?</b><br>Pensaba que ser líder era ser quien da las órdenes y se encarga de todo; que liderar y mandar eran lo mismo.</p>
-                  </div>
-                  <div class="ba ba--after">
-                    <p class="ba__label">Después</p>
-                    <p><b>¿Qué descubrí sobre mí?</b><br>Que soy un buen líder, que puedo llevar un equipo y que me importa que las cosas salgan bien.</p>
-                    <p><b>¿Qué habilidad fortalecí?</b><br>Mi carácter: aprendí a mantenerme firme, a escuchar y a decidir cuando el equipo lo necesitaba.</p>
-                    <p><b>¿Qué necesito mejorar?</b><br>La responsabilidad y la puntualidad: cumplir mis propios tiempos con la misma exigencia con la que pido los de los demás.</p>
-                    <p><b>¿Qué aprendizaje llevaré a mi vida?</b><br>Fue un curso interesante y muy bueno. Me llevo que liderar es sumar, y que un equipo bien coordinado llega más lejos que cualquiera por su cuenta.</p>
+          <div class="accordion">
+            <!-- INTEGRANTE 1 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="ref-1"
+                  id="ref-1-btn"
+                >
+                  <span class="media media--avatar" data-label=""
+                    ><img
+                      src="img/autores/integrante1.jpg"
+                      alt=""
+                      loading="lazy"
+                  /></span>
+                  <span>Diego Jones</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="ref-1"
+                role="region"
+                aria-labelledby="ref-1-btn"
+              >
+                <div class="acc__content">
+                  <div class="before-after">
+                    <div class="ba ba--before">
+                      <p class="ba__label">Antes</p>
+                      <p>
+                        <b>¿Cómo entendía el liderazgo antes del curso?</b
+                        ><br />Pensaba que ser líder era ser quien da las
+                        órdenes y se encarga de todo; que liderar y mandar eran
+                        lo mismo.
+                      </p>
+                    </div>
+                    <div class="ba ba--after">
+                      <p class="ba__label">Después</p>
+                      <p>
+                        <b>¿Qué descubrí sobre mí?</b><br />Que soy un buen
+                        líder, que puedo llevar un equipo y que me importa que
+                        las cosas salgan bien.
+                      </p>
+                      <p>
+                        <b>¿Qué habilidad fortalecí?</b><br />Mi carácter:
+                        aprendí a mantenerme firme, a escuchar y a decidir
+                        cuando el equipo lo necesitaba.
+                      </p>
+                      <p>
+                        <b>¿Qué necesito mejorar?</b><br />La responsabilidad y
+                        la puntualidad: cumplir mis propios tiempos con la misma
+                        exigencia con la que pido los de los demás.
+                      </p>
+                      <p>
+                        <b>¿Qué aprendizaje llevaré a mi vida?</b><br />Fue un
+                        curso interesante y muy bueno. Me llevo que liderar es
+                        sumar, y que un equipo bien coordinado llega más lejos
+                        que cualquiera por su cuenta.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 1 -->
+            <!-- FIN INTEGRANTE 1 -->
 
-          <!-- INTEGRANTE 2 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="ref-2" id="ref-2-btn">
-                <span class="media media--avatar" data-label=""><img src="img/autores/integrante2.jpg" alt="" loading="lazy"></span>
-                <span>Alexander Aguilar</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="ref-2" role="region" aria-labelledby="ref-2-btn">
-              <div class="acc__content">
-                <div class="before-after">
-                  <div class="ba ba--before">
-                    <p class="ba__label">Antes</p>
-                    <p><b>¿Cómo entendía el liderazgo antes del curso?</b><br>[RESPUESTA]</p>
-                  </div>
-                  <div class="ba ba--after">
-                    <p class="ba__label">Después</p>
-                    <p><b>¿Qué descubrí sobre mí?</b><br>[RESPUESTA]</p>
-                    <p><b>¿Qué habilidad fortalecí?</b><br>[RESPUESTA]</p>
-                    <p><b>¿Qué necesito mejorar?</b><br>[RESPUESTA]</p>
-                    <p><b>¿Qué aprendizaje llevaré a mi vida?</b><br>[RESPUESTA]</p>
+            <!-- INTEGRANTE 2 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="ref-2"
+                  id="ref-2-btn"
+                >
+                  <span class="media media--avatar" data-label=""
+                    ><img
+                      src="img/autores/integrante2.jpg"
+                      alt=""
+                      loading="lazy"
+                  /></span>
+                  <span>Alexander Aguilar</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="ref-2"
+                role="region"
+                aria-labelledby="ref-2-btn"
+              >
+                <div class="acc__content">
+                  <div class="before-after">
+                    <div class="ba ba--before">
+                      <p class="ba__label">Antes</p>
+                      <p>
+                        <b>¿Cómo entendía el liderazgo antes del curso?</b
+                        ><br />Subestimaba esta materia y la consideraba
+                        “innecesaria”; al inicio, los conceptos de liderazgo
+                        también me parecían algo sobrevalorados, y tampoco me
+                        preocupaban demasiado mis habilidades sociales y
+                        personales.
+                      </p>
+                    </div>
+                    <div class="ba ba--after">
+                      <p class="ba__label">Después</p>
+                      <p>
+                        <b>¿Qué descubrí sobre mí?</b><br />Descubrí que mi
+                        inteligencia emocional es fuerte.
+                      </p>
+                      <p>
+                        <b>¿Qué habilidad fortalecí?</b><br />Fortalecí algunas
+                        habilidades sociales y personales, además de hábitos
+                        importantes. El curso me ayudó a saber cómo mejorar mi
+                        liderazgo.
+                      </p>
+                      <p>
+                        <b>¿Qué necesito mejorar?</b><br />Seguir trabajando en
+                        mi liderazgo y mantener presentes conceptos como los
+                        hábitos y la inteligencia emocional, que deberíamos
+                        tener en cuenta en todo momento pero solemos dejar de
+                        lado.
+                      </p>
+                      <p>
+                        <b>¿Qué aprendizaje llevaré a mi vida?</b><br />Este
+                        curso me ayudó a comprender situaciones de la vida
+                        cotidiana y del ambiente laboral; cada tema me hizo
+                        mirar a mi alrededor y aplicarlo. Aunque subestimé la
+                        materia, en realidad me fue muy útil para desarrollarme
+                        en aspectos personales a los que antes no les prestaba
+                        atención.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 2 -->
+            <!-- FIN INTEGRANTE 2 -->
 
-          <!-- INTEGRANTE 3 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="ref-3" id="ref-3-btn">
-                <span class="media media--avatar" data-label=""><img src="img/autores/integrante3.jpg" alt="" loading="lazy"></span>
-                <span>Diogo Munoz</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="ref-3" role="region" aria-labelledby="ref-3-btn">
-              <div class="acc__content">
-                <div class="before-after">
-                  <div class="ba ba--before">
-                    <p class="ba__label">Antes</p>
-                    <p><b>¿Cómo entendía el liderazgo antes del curso?</b><br>[RESPUESTA]</p>
-                  </div>
-                  <div class="ba ba--after">
-                    <p class="ba__label">Después</p>
-                    <p><b>¿Qué descubrí sobre mí?</b><br>[RESPUESTA]</p>
-                    <p><b>¿Qué habilidad fortalecí?</b><br>[RESPUESTA]</p>
-                    <p><b>¿Qué necesito mejorar?</b><br>[RESPUESTA]</p>
-                    <p><b>¿Qué aprendizaje llevaré a mi vida?</b><br>[RESPUESTA]</p>
+            <!-- INTEGRANTE 3 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="ref-3"
+                  id="ref-3-btn"
+                >
+                  <span class="media media--avatar" data-label=""
+                    ><img
+                      src="img/autores/integrante3.jpg"
+                      alt=""
+                      loading="lazy"
+                  /></span>
+                  <span>Diogo Muñoz</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="ref-3"
+                role="region"
+                aria-labelledby="ref-3-btn"
+              >
+                <div class="acc__content">
+                  <div class="before-after">
+                    <div class="ba ba--before">
+                      <p class="ba__label">Antes</p>
+                      <p>
+                        <b>¿Cómo entendía el liderazgo antes del curso?</b
+                        ><br />Veía las diferencias en la forma de pensar o de
+                        trabajar de cada persona como un obstáculo para el
+                        trabajo en equipo.
+                      </p>
+                    </div>
+                    <div class="ba ba--after">
+                      <p class="ba__label">Después</p>
+                      <p>
+                        <b>¿Qué descubrí sobre mí?</b><br />Reconocí la
+                        importancia de la paciencia, la comunicación y la
+                        colaboración, y comprendí que esas diferencias no son un
+                        obstáculo, sino una oportunidad para complementar
+                        nuestras habilidades.
+                      </p>
+                      <p>
+                        <b>¿Qué habilidad fortalecí?</b><br />Aprendí a
+                        escuchar, a aceptar sugerencias y a estar dispuesto a
+                        cambiar una idea cuando existe una mejor alternativa. Mi
+                        aporte fue colaborar desde mis capacidades, buscar
+                        soluciones y participar en el desarrollo del proyecto.
+                      </p>
+                      <p>
+                        <b>¿Qué necesito mejorar?</b><br />En futuros proyectos
+                        procuraré comunicarme mejor, mantener la paciencia y
+                        aprovechar las fortalezas de cada integrante.
+                      </p>
+                      <p>
+                        <b>¿Qué aprendizaje llevaré a mi vida?</b><br />Que un
+                        buen resultado no depende únicamente de una persona,
+                        sino del compromiso de todos.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-          <!-- FIN INTEGRANTE 3 -->
+            <!-- FIN INTEGRANTE 3 -->
 
-          <!-- INTEGRANTE 4 -->
-          <div class="acc reveal">
-            <h3 class="acc__h">
-              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="ref-4" id="ref-4-btn">
-                <span class="media media--avatar" data-label=""><img src="img/autores/integrante4.jpg" alt="" loading="lazy"></span>
-                <span>Edir Martínez</span>
-                <span class="acc__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="acc__panel" id="ref-4" role="region" aria-labelledby="ref-4-btn">
-              <div class="acc__content">
-                <div class="before-after">
-                  <div class="ba ba--before">
-                    <p class="ba__label">Antes</p>
-                    <p><b>¿Cómo entendía el liderazgo antes del curso?</b><br>Antes del curso confundía el liderazgo con mandar.</p>
-                  </div>
-                  <div class="ba ba--after">
-                    <p class="ba__label">Después</p>
-                    <p><b>¿Qué descubrí sobre mí?</b><br>Descubrí que, en ocasiones, mi comunicación no es asertiva.</p>
-                    <p><b>¿Qué habilidad fortalecí?</b><br>A lo largo de este semestre mejoré mis hábitos de comunicación.</p>
-                    <p><b>¿Qué necesito mejorar?</b><br>Mi forma de trabajar en equipo todavía puede refinarse un poco más.</p>
-                    <p><b>¿Qué aprendizaje llevaré a mi vida?</b><br>Que es mucho más importante escuchar que hablar.</p>
+            <!-- INTEGRANTE 4 -->
+            <div class="acc reveal">
+              <h3 class="acc__h">
+                <button
+                  class="acc__btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="ref-4"
+                  id="ref-4-btn"
+                >
+                  <span class="media media--avatar" data-label=""
+                    ><img
+                      src="img/autores/integrante4.jpg"
+                      alt=""
+                      loading="lazy"
+                  /></span>
+                  <span>Edir Martínez</span>
+                  <span class="acc__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="acc__panel"
+                id="ref-4"
+                role="region"
+                aria-labelledby="ref-4-btn"
+              >
+                <div class="acc__content">
+                  <div class="before-after">
+                    <div class="ba ba--before">
+                      <p class="ba__label">Antes</p>
+                      <p>
+                        <b>¿Cómo entendía el liderazgo antes del curso?</b
+                        ><br />Antes del curso confundía el liderazgo con
+                        mandar. Ahora entiendo que “mandar” no es la palabra
+                        correcta: ser líder es formar parte del proceso y apoyar
+                        a los demás para conseguir un objetivo en común. El
+                        puesto de un líder es bastante complejo y mucha gente
+                        subestima su importancia; sin embargo, los demás roles
+                        también son fundamentales. Un equipo es como una
+                        máquina: solo funciona al 100&nbsp;% cuando todas sus
+                        piezas trabajan juntas.
+                      </p>
+                    </div>
+                    <div class="ba ba--after">
+                      <p class="ba__label">Después</p>
+                      <p>
+                        <b>¿Qué descubrí sobre mí?</b><br />Descubrí que, en
+                        ocasiones, mi comunicación no es asertiva.
+                      </p>
+                      <p>
+                        <b>¿Qué habilidad fortalecí?</b><br />A lo largo de este
+                        semestre mejoré mis hábitos de comunicación.
+                      </p>
+                      <p>
+                        <b>¿Qué necesito mejorar?</b><br />Mi forma de trabajar
+                        en equipo todavía puede refinarse un poco más.
+                      </p>
+                      <p>
+                        <b>¿Qué aprendizaje llevaré a mi vida?</b><br />Que es
+                        mucho más importante escuchar que hablar.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
+            <!-- FIN INTEGRANTE 4 -->
           </div>
-          <!-- FIN INTEGRANTE 4 -->
-
         </div>
-      </div>
-    </section>
-    <!-- ===== FIN 10 · MI ANTES Y MI DESPUÉS ===== -->
+      </section>
+      <!-- ===== FIN 10 · MI ANTES Y MI DESPUÉS ===== -->
 
-
-    <!-- ============================================================
+      <!-- ============================================================
          11 · LIDERAZGO E INTELIGENCIA ARTIFICIAL
          ============================================================ -->
-    <section id="ia" class="section" style="--accent: var(--yellow); --accent-ink: var(--yellow-ink);">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="section__num" aria-hidden="true">11</span>
-          <p class="section__kicker">Tecnología y trabajo colaborativo</p>
-          <h2 class="section__title">Liderazgo e <span class="marker">inteligencia artificial</span></h2>
-          <p class="section__lead">La inteligencia artificial ya forma parte de la universidad y del trabajo. Para un líder, la pregunta no es si usarla, sino cómo: como una herramienta que apoya al equipo, sin quitarle a las personas lo que solo ellas pueden dar.</p>
-        </header>
+      <section
+        id="ia"
+        class="section"
+        style="--accent: var(--yellow); --accent-ink: var(--yellow-ink)"
+      >
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__num" aria-hidden="true">11</span>
+            <p class="section__kicker">Tecnología y trabajo colaborativo</p>
+            <h2 class="section__title">
+              Liderazgo e <span class="marker">inteligencia artificial</span>
+            </h2>
+            <p class="section__lead">
+              La inteligencia artificial ya forma parte de la universidad y del
+              trabajo. Para un líder, la pregunta no es si usarla, sino cómo:
+              como una herramienta que apoya al equipo, sin quitarle a las
+              personas lo que solo ellas pueden dar.
+            </p>
+          </header>
 
-        <div class="versus reveal">
-          <article class="versus__col versus__col--good">
-            <h3>✅ La IA puede apoyar…</h3>
-            <ul>
-              <li>La organización del trabajo y de los tiempos.</li>
-              <li>Las técnicas de liderazgo.</li>
-              <li>El desarrollo de dinámicas para el equipo.</li>
-            </ul>
-          </article>
-          <span class="versus__vs" aria-hidden="true">VS</span>
-          <article class="versus__col versus__col--bad">
-            <h3>⚠️ La IA puede dificultar…</h3>
-            <ul>
-              <li>La comunicación efectiva.</li>
-              <li>Los buenos hábitos de trabajo en equipo.</li>
-              <li>El desarrollo de “sociedades” entre integrantes, por la falta de interacción de unos con otros.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="debate reveal">
-          <p class="debate__q">¿Puede la IA reemplazar las cualidades humanas de un líder?</p>
-          <p class="debate__a">No. La IA no reemplaza las cualidades humanas de un líder: las puede potenciar. Estudiantes, educadores y profesionales necesitamos entender rápido que la inteligencia artificial es una herramienta más, y que su propósito es ayudarnos, no reemplazarnos.</p>
-        </div>
-
-        <div class="two-col">
-          <div class="reveal">
-            <h3 class="subhead">Decisiones que deben seguir en manos de personas</h3>
-            <p class="human-note">Un algoritmo puede procesar datos en segundos, pero no tiene empatía para notar cuando un compañero está pasando un mal momento, ni criterio ético para mediar un conflicto. La IA nos ayuda a analizar información rápido y a tomar mejores decisiones, pero el juicio final, la responsabilidad y el toque humano siempre deben quedarse en manos de las personas.</p>
+          <div class="versus reveal">
+            <article class="versus__col versus__col--good">
+              <h3>✅ La IA puede apoyar…</h3>
+              <ul>
+                <li>La organización del trabajo y de los tiempos.</li>
+                <li>Las técnicas de liderazgo.</li>
+                <li>El desarrollo de dinámicas para el equipo.</li>
+              </ul>
+            </article>
+            <span class="versus__vs" aria-hidden="true">VS</span>
+            <article class="versus__col versus__col--bad">
+              <h3>⚠️ La IA puede dificultar…</h3>
+              <ul>
+                <li>La comunicación efectiva.</li>
+                <li>Los buenos hábitos de trabajo en equipo.</li>
+                <li>
+                  El desarrollo de “sociedades” entre integrantes, por la falta
+                  de interacción de unos con otros.
+                </li>
+              </ul>
+            </article>
           </div>
 
-          <div class="reveal">
-            <h3 class="subhead">Declaración de uso de IA</h3>
-            <div class="table-wrap">
-              <table class="table">
-                <thead>
-                  <tr><th scope="col">Herramienta</th><th scope="col">Para qué la usamos</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td>Anthropic Claude</td><td>Asistente técnico durante el desarrollo y estructuración de nuestra plataforma web.</td></tr>
-                  <tr><td>Google Gemini</td><td>Correcciones de redacción.</td></tr>
-                </tbody>
-              </table>
+          <div class="debate reveal">
+            <p class="debate__q">
+              ¿Puede la IA reemplazar las cualidades humanas de un líder?
+            </p>
+            <p class="debate__a">
+              No. La IA no reemplaza las cualidades humanas de un líder: las
+              puede potenciar. Estudiantes, educadores y profesionales
+              necesitamos entender rápido que la inteligencia artificial es una
+              herramienta más, y que su propósito es ayudarnos, no
+              reemplazarnos.
+            </p>
+          </div>
+
+          <div class="two-col">
+            <div class="reveal">
+              <h3 class="subhead">
+                Decisiones que deben seguir en manos de personas
+              </h3>
+              <p class="human-note">
+                Un algoritmo puede procesar datos en segundos, pero no tiene
+                empatía para notar cuando un compañero está pasando un mal
+                momento, ni criterio ético para mediar un conflicto. La IA nos
+                ayuda a analizar información rápido y a tomar mejores
+                decisiones, pero el juicio final, la responsabilidad y el toque
+                humano siempre deben quedarse en manos de las personas.
+              </p>
+            </div>
+
+            <div class="reveal">
+              <h3 class="subhead">Declaración de uso de IA</h3>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Herramienta</th>
+                      <th scope="col">Para qué la usamos</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Anthropic Claude</td>
+                      <td>
+                        Asistente técnico durante el desarrollo y estructuración
+                        de nuestra plataforma web.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Google Gemini</td>
+                      <td>Correcciones de redacción.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-    <!-- ===== FIN 11 · LIDERAZGO E IA ===== -->
+      </section>
+      <!-- ===== FIN 11 · LIDERAZGO E IA ===== -->
 
-
-    <!-- ============================================================
+      <!-- ============================================================
          12 · NUESTRO LEGADO — CONTRAPORTADA
          ============================================================ -->
-    <section id="legado" class="backcover">
-      <div class="backcover__blob backcover__blob--1" aria-hidden="true"></div>
-      <div class="backcover__blob backcover__blob--2" aria-hidden="true"></div>
+      <section id="legado" class="backcover">
+        <div
+          class="backcover__blob backcover__blob--1"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="backcover__blob backcover__blob--2"
+          aria-hidden="true"
+        ></div>
 
-      <div class="container">
-        <header class="section__head section__head--light reveal">
-          <span class="section__num" aria-hidden="true">12</span>
-          <p class="section__kicker">Contraportada</p>
-          <h2 class="section__title">Nuestro legado</h2>
-        </header>
+        <div class="container">
+          <header class="section__head section__head--light reveal">
+            <span class="section__num" aria-hidden="true">12</span>
+            <p class="section__kicker">Contraportada</p>
+            <h2 class="section__title">Nuestro legado</h2>
+          </header>
 
-        <blockquote class="legacy__quote reveal">“No ganamos por evitar las caídas, sino por tener el temple de levantarnos siempre como uno solo.”</blockquote>
-        <p class="legacy__message reveal">Gracias por leer hasta la última página de Acero Vivo. Todo lo que leíste aquí es el reflejo real de cuatro estudiantes que decidieron transformar la presión en aprendizaje y la unión en su mayor fortaleza. Llévate estas ideas a tu propio equipo, practica la empatía antes de juzgar y nunca dejes de forjar tu mejor versión.</p>
+          <blockquote class="legacy__quote reveal">
+            “No ganamos por evitar las caídas, sino por tener el temple de
+            levantarnos siempre como uno solo.”
+          </blockquote>
+          <p class="legacy__message reveal">
+            Gracias por leer hasta la última página de Acero Vivo. Todo lo que
+            leíste aquí es el reflejo real de cuatro estudiantes que decidieron
+            transformar la presión en aprendizaje y la unión en su mayor
+            fortaleza. Llévate estas ideas a tu propio equipo, practica la
+            empatía antes de juzgar y nunca dejes de forjar tu mejor versión.
+          </p>
 
-        <div class="backcover__credits">
-          <div class="reveal">
-            <h3 class="backcover__h">Créditos</h3>
-            <dl class="rolling-credits">
-              <div><dt>Dirección editorial</dt><dd>Titanes de Acero</dd></div>
-              <div><dt>Redacción</dt><dd>Diogo Munoz</dd></div>
-              <div><dt>Diseño y maquetación</dt><dd>Edir Martínez</dd></div>
-              <div><dt>Fotografía</dt><dd>Alexander Aguilar</dd></div>
-              <div><dt>Producción del cortometraje</dt><dd>Diogo Munoz y Diego Jones</dd></div>
-              <div><dt>Edición de video</dt><dd>Diogo Munoz</dd></div>
-            </dl>
+          <div class="backcover__credits">
+            <div class="reveal">
+              <h3 class="backcover__h">Créditos</h3>
+              <dl class="rolling-credits">
+                <div>
+                  <dt>Dirección editorial</dt>
+                  <dd>Titanes de Acero</dd>
+                </div>
+                <div>
+                  <dt>Redacción</dt>
+                  <dd>Alexander Aguilar</dd>
+                </div>
+                <div>
+                  <dt>Diseño y maquetación</dt>
+                  <dd>Edir Martínez</dd>
+                </div>
+                <div>
+                  <dt>Fotografía</dt>
+                  <dd>Alexander Aguilar</dd>
+                </div>
+                <div>
+                  <dt>Producción del cortometraje</dt>
+                  <dd>Diogo Muñoz y Diego Jones</dd>
+                </div>
+                <div>
+                  <dt>Edición de video</dt>
+                  <dd>Diogo Muñoz</dd>
+                </div>
+              </dl>
+            </div>
           </div>
-
         </div>
-      </div>
 
-      <footer class="site-footer">
-        <p>Acero Vivo · Titanes de Acero · Trabajo en Equipo y Liderazgo · 2026</p>
-      </footer>
-    </section>
-    <!-- ===== FIN 12 · NUESTRO LEGADO ===== -->
+        <footer class="site-footer">
+          <p>
+            Acero Vivo · Titanes de Acero · Trabajo en Equipo y Liderazgo · 2026
+          </p>
+        </footer>
+      </section>
+      <!-- ===== FIN 12 · NUESTRO LEGADO ===== -->
+    </main>
 
-  </main>
+    <!-- Botón volver arriba -->
+    <a class="to-top" href="#portada" aria-label="Volver arriba">↑</a>
 
-  <!-- Botón volver arriba -->
-  <a class="to-top" href="#portada" aria-label="Volver arriba">↑</a>
-
-  <!-- Lightbox de la galería (lo controla main.js) -->
-  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
-    <button class="lightbox__close" type="button" aria-label="Cerrar">✕</button>
-    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto anterior">‹</button>
-    <figure class="lightbox__figure">
-      <div class="lightbox__media"></div>
-      <figcaption class="lightbox__caption"></figcaption>
-    </figure>
-    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Foto siguiente">›</button>
-  </div>
-
-</body>
+    <!-- Lightbox de la galería (lo controla main.js) -->
+    <div
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Foto ampliada"
+      hidden
+    >
+      <button class="lightbox__close" type="button" aria-label="Cerrar">
+        ✕
+      </button>
+      <button
+        class="lightbox__nav lightbox__nav--prev"
+        type="button"
+        aria-label="Foto anterior"
+      >
+        ‹
+      </button>
+      <figure class="lightbox__figure">
+        <div class="lightbox__media"></div>
+        <figcaption class="lightbox__caption"></figcaption>
+      </figure>
+      <button
+        class="lightbox__nav lightbox__nav--next"
+        type="button"
+        aria-label="Foto siguiente"
+      >
+        ›
+      </button>
+    </div>
+  </body>
 </html>
